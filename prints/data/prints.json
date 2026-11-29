@@ -1,0 +1,578 @@
+{
+ "_about": "Sample prints for the marketplace preview. Every title and filmmaker here is invented. Prices are proposals in US dollars. Nothing is hosted or sold.",
+ "version": 0,
+ "draft": true,
+ "currency": "USD",
+ "split": {
+  "filmmakerShare": 0.7,
+  "cardFeePercent": 0.029,
+  "cardFeeFixed": 0.3,
+  "note": "Proposed: the filmmaker gets 70% of the price; card fees come out of our share."
+ },
+ "prices": {
+  "feature": 4.99,
+  "doc": 4.99,
+  "short": 1.99,
+  "series": 1.99
+ },
+ "licence": "Yours to keep: stream any time, or download to watch offline on up to three devices.",
+ "featured": "salt-for-the-harmattan",
+ "makers": [
+  {
+   "slug": "tobenna-ife-adeyemi",
+   "name": "Tobenna Ife-Adeyemi",
+   "city": "Lagos"
+  },
+  {
+   "slug": "marcus-oyelaran-pryce",
+   "name": "Marcus Oyelaran-Pryce",
+   "city": "London"
+  },
+  {
+   "slug": "keziah-lamont",
+   "name": "Keziah Lamont",
+   "city": "Atlanta"
+  },
+  {
+   "slug": "efua-mensah-darko",
+   "name": "Efua Mensah-Darko",
+   "city": "Accra"
+  },
+  {
+   "slug": "desmond-rowe-clarke",
+   "name": "Desmond Rowe-Clarke",
+   "city": "Kingston"
+  },
+  {
+   "slug": "lindiwe-sithebe-ncube",
+   "name": "Lindiwe Sithebe-Ncube",
+   "city": "Durban"
+  },
+  {
+   "slug": "odessa-fairweather",
+   "name": "Odessa Fairweather",
+   "city": "Detroit"
+  },
+  {
+   "slug": "naomi-pettaway",
+   "name": "Naomi Pettaway",
+   "city": "New York"
+  },
+  {
+   "slug": "folarin-adesuwa-bello",
+   "name": "Folarin Adesuwa-Bello",
+   "city": "Ibadan"
+  },
+  {
+   "slug": "wanjiru-kamau-ochieng",
+   "name": "Wanjiru Kamau-Ochieng",
+   "city": "Nairobi"
+  },
+  {
+   "slug": "iara-conceicao-santos",
+   "name": "Iara Conceição Santos",
+   "city": "Salvador"
+  },
+  {
+   "slug": "jericho-vance",
+   "name": "Jericho Vance",
+   "city": "Memphis"
+  },
+  {
+   "slug": "aminata-diallo-roux",
+   "name": "Aminata Diallo-Roux",
+   "city": "Paris"
+  },
+  {
+   "slug": "andre-whitlow",
+   "name": "Andre Whitlow",
+   "city": "Chicago"
+  },
+  {
+   "slug": "grace-adjoa-benn",
+   "name": "Grace Adjoa Benn",
+   "city": "Birmingham"
+  },
+  {
+   "slug": "hollis-grovner",
+   "name": "Hollis Grovner",
+   "city": "Savannah"
+  }
+ ],
+ "prints": [
+  {
+   "slug": "salt-for-the-harmattan",
+   "title": "Salt for the Harmattan",
+   "kind": "feature",
+   "runtimeMinutes": 98,
+   "year": 2025,
+   "city": "Lagos",
+   "country": "Nigeria",
+   "maker": "tobenna-ife-adeyemi",
+   "colour": "#7A3B22",
+   "threads": [
+    "returning-love"
+   ],
+   "categories": [
+    "romance",
+    "international"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Two old lovers share a car across Lagos the week the dry wind comes back.",
+   "makerNote": "I wrote it after my parents met again at a funeral, thirty years apart. I wanted the city to feel like weather.",
+   "price": 4.99,
+   "addedAt": "2026-11-10"
+  },
+  {
+   "slug": "okada-lullaby",
+   "title": "Okada Lullaby",
+   "kind": "short",
+   "runtimeMinutes": 11,
+   "year": 2023,
+   "city": "Lagos",
+   "country": "Nigeria",
+   "maker": "tobenna-ife-adeyemi",
+   "colour": "#5E2A3A",
+   "threads": [
+    "memory"
+   ],
+   "categories": [
+    "drama"
+   ],
+   "qualifies": [
+    "lead",
+    "creator"
+   ],
+   "hook": "A motorbike rider sings his daughter to sleep over the phone between fares.",
+   "makerNote": "Shot over four nights on the back of a real okada, with the rider's own song.",
+   "price": 1.99,
+   "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "night-bus-to-peckham",
+   "title": "Night Bus to Peckham",
+   "kind": "short",
+   "runtimeMinutes": 19,
+   "year": 2025,
+   "city": "London",
+   "country": "United Kingdom",
+   "maker": "marcus-oyelaran-pryce",
+   "colour": "#2F3A6B",
+   "threads": [
+    "homecoming"
+   ],
+   "categories": [
+    "drama"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A son rides the N36 home to tell his mother something, and keeps missing his stop.",
+   "makerNote": "Every seat on that bus has heard a confession. This is one of them.",
+   "price": 1.99,
+   "addedAt": "2026-11-12"
+  },
+  {
+   "slug": "the-braiders",
+   "title": "The Braiders",
+   "kind": "doc",
+   "runtimeMinutes": 74,
+   "year": 2024,
+   "city": "Atlanta",
+   "country": "United States",
+   "maker": "keziah-lamont",
+   "colour": "#8A4A2E",
+   "threads": [
+    "memory"
+   ],
+   "categories": [
+    "documentary"
+   ],
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "Eight hours in one chair, and the stories that come out of a Saturday shop.",
+   "makerNote": "My aunt's salon raised me. I put a camera in the corner for a year and let the women talk.",
+   "price": 4.99,
+   "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "ancestor-unlisted",
+   "title": "Ancestor, Unlisted",
+   "kind": "short",
+   "runtimeMinutes": 24,
+   "year": 2026,
+   "city": "Accra",
+   "country": "Ghana",
+   "maker": "efua-mensah-darko",
+   "colour": "#3B2A5E",
+   "threads": [
+    "spirits"
+   ],
+   "categories": [
+    "horror",
+    "avant-garde"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A census worker in Accra keeps meeting a woman no record says exists.",
+   "makerNote": "A ghost story about paperwork, and who gets counted.",
+   "price": 1.99,
+   "addedAt": "2026-11-14"
+  },
+  {
+   "slug": "the-tro-tro-choir",
+   "title": "The Tro-Tro Choir",
+   "kind": "short",
+   "runtimeMinutes": 16,
+   "year": 2024,
+   "city": "Accra",
+   "country": "Ghana",
+   "maker": "efua-mensah-darko",
+   "colour": "#6B4A1E",
+   "threads": [
+    "homecoming"
+   ],
+   "categories": [
+    "music",
+    "comedy"
+   ],
+   "qualifies": [
+    "lead",
+    "creator"
+   ],
+   "hook": "Strangers on a minibus end up singing the same hymn, badly, then beautifully.",
+   "makerNote": "One take, fourteen minutes, one very patient driver.",
+   "price": 1.99,
+   "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "kingston-tape-loop",
+   "title": "Kingston Tape Loop",
+   "kind": "feature",
+   "runtimeMinutes": 91,
+   "year": 2025,
+   "city": "Kingston",
+   "country": "Jamaica",
+   "maker": "desmond-rowe-clarke",
+   "colour": "#1F4A3E",
+   "threads": [
+    "loops"
+   ],
+   "categories": [
+    "music",
+    "drama"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A dub engineer finds his dead brother's voice on a reel he swears he never recorded.",
+   "makerNote": "Made with three generations of a sound system family. The reels in the film are real.",
+   "price": 4.99,
+   "addedAt": "2026-11-16"
+  },
+  {
+   "slug": "low-tide-durban",
+   "title": "Low Tide, Durban",
+   "kind": "feature",
+   "runtimeMinutes": 104,
+   "year": 2024,
+   "city": "Durban",
+   "country": "South Africa",
+   "maker": "lindiwe-sithebe-ncube",
+   "colour": "#244A6B",
+   "threads": [
+    "homecoming"
+   ],
+   "categories": [
+    "drama",
+    "international"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A swimmer comes home to the beach where she stopped swimming.",
+   "makerNote": "The sea at North Beach is a character. We waited weeks for the right tide.",
+   "price": 4.99,
+   "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "what-grandmother-kept",
+   "title": "What Grandmother Kept",
+   "kind": "doc",
+   "runtimeMinutes": 82,
+   "year": 2025,
+   "city": "Detroit",
+   "country": "United States",
+   "maker": "odessa-fairweather",
+   "colour": "#5A2A4A",
+   "threads": [
+    "memory"
+   ],
+   "categories": [
+    "documentary"
+   ],
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "Forty shoeboxes of receipts, letters and photographs, and the life they add up to.",
+   "makerNote": "My grandmother kept everything. Sorting it took two years and told me who she was.",
+   "price": 4.99,
+   "addedAt": "2026-11-18"
+  },
+  {
+   "slug": "second-life-of-june",
+   "title": "Second Life of June",
+   "kind": "series",
+   "runtimeMinutes": 31,
+   "year": 2026,
+   "city": "New York",
+   "country": "United States",
+   "maker": "naomi-pettaway",
+   "colour": "#8A2E4E",
+   "threads": [
+    "returning-love"
+   ],
+   "categories": [
+    "comedy",
+    "romance"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Episode one. A widow in Bed-Stuy starts dating again and keeps meeting her late husband's friends.",
+   "makerNote": "The pilot for a six-part series. We're selling episode one to fund the rest.",
+   "price": 1.99,
+   "addedAt": "2026-11-19"
+  },
+  {
+   "slug": "babas-radio",
+   "title": "Bàbá's Radio",
+   "kind": "short",
+   "runtimeMinutes": 14,
+   "year": 2025,
+   "city": "Ibadan",
+   "country": "Nigeria",
+   "maker": "folarin-adesuwa-bello",
+   "colour": "#7A5A22",
+   "threads": [
+    "memory"
+   ],
+   "categories": [
+    "music",
+    "family"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A boy repairs his late father's radio and hears the old station still playing.",
+   "makerNote": "For everyone who grew up with a radio that only one person was allowed to tune.",
+   "price": 1.99,
+   "addedAt": "2026-11-20"
+  },
+  {
+   "slug": "the-uncle-who-came-back-as-a-heron",
+   "title": "The Uncle Who Came Back as a Heron",
+   "kind": "short",
+   "runtimeMinutes": 22,
+   "year": 2026,
+   "city": "Nairobi",
+   "country": "Kenya",
+   "maker": "wanjiru-kamau-ochieng",
+   "colour": "#2E5A5A",
+   "threads": [
+    "spirits"
+   ],
+   "categories": [
+    "animation",
+    "family"
+   ],
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "Hand-painted animation. A family decides the heron at the dam is their uncle, and argues about it.",
+   "makerNote": "Eleven thousand painted frames, one heron, a lot of uncles.",
+   "price": 1.99,
+   "addedAt": "2026-11-21"
+  },
+  {
+   "slug": "salvador-after-rain",
+   "title": "Salvador After Rain",
+   "kind": "feature",
+   "runtimeMinutes": 96,
+   "year": 2025,
+   "city": "Salvador",
+   "country": "Brazil",
+   "maker": "iara-conceicao-santos",
+   "colour": "#6B2A2A",
+   "threads": [
+    "returning-love"
+   ],
+   "categories": [
+    "romance",
+    "international"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "In Portuguese. A capoeira teacher and a returning nurse fall back into an old rhythm.",
+   "makerNote": "Salvador is the most African city outside Africa. I wanted to film it in love.",
+   "price": 4.99,
+   "addedAt": "2026-11-22"
+  },
+  {
+   "slug": "tabernacle-3am",
+   "title": "Tabernacle, 3 a.m.",
+   "kind": "short",
+   "runtimeMinutes": 17,
+   "year": 2024,
+   "city": "Memphis",
+   "country": "United States",
+   "maker": "jericho-vance",
+   "colour": "#3A1A2E",
+   "threads": [
+    "spirits"
+   ],
+   "categories": [
+    "horror"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A night janitor at a storefront church hears the congregation arrive. Nobody else is there.",
+   "makerNote": "My first film. Shot in the church my grandfather built, with his blessing.",
+   "price": 1.99,
+   "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "chateau-rouge",
+   "title": "Château Rouge",
+   "kind": "doc",
+   "runtimeMinutes": 68,
+   "year": 2025,
+   "city": "Paris",
+   "country": "France",
+   "maker": "aminata-diallo-roux",
+   "colour": "#5E1E3A",
+   "threads": [
+    "homecoming"
+   ],
+   "categories": [
+    "documentary",
+    "international"
+   ],
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "In French. A year in the Paris market where West Africa does its shopping.",
+   "makerNote": "I grew up two streets away. The traders let me stay because I kept buying fish.",
+   "price": 4.99,
+   "addedAt": "2026-11-24"
+  },
+  {
+   "slug": "deadstock",
+   "title": "Deadstock",
+   "kind": "feature",
+   "runtimeMinutes": 88,
+   "year": 2026,
+   "city": "Chicago",
+   "country": "United States",
+   "maker": "andre-whitlow",
+   "colour": "#2A2A4E",
+   "threads": [
+    "loops"
+   ],
+   "categories": [
+    "crime",
+    "thriller"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A sneaker reseller on the South Side gets one week to move a warehouse he shouldn't have.",
+   "makerNote": "A crime film about the hustle, shot on the streets it's about, with people who live there.",
+   "price": 4.99,
+   "addedAt": "2026-11-25"
+  },
+  {
+   "slug": "lovers-rock-is-a-verb",
+   "title": "Lovers Rock Is a Verb",
+   "kind": "short",
+   "runtimeMinutes": 12,
+   "year": 2025,
+   "city": "Birmingham",
+   "country": "United Kingdom",
+   "maker": "grace-adjoa-benn",
+   "colour": "#7A2E5A",
+   "threads": [
+    "returning-love"
+   ],
+   "categories": [
+    "music",
+    "romance"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A seventy-year-old couple teach their grandson how they used to dance.",
+   "makerNote": "My grandparents, playing themselves, in their own front room.",
+   "price": 1.99,
+   "addedAt": "2026-11-26"
+  },
+  {
+   "slug": "every-year-at-the-island",
+   "title": "Every Year at the Island",
+   "kind": "doc",
+   "runtimeMinutes": 79,
+   "year": 2024,
+   "city": "Georgia Sea Islands",
+   "country": "United States",
+   "maker": "hollis-grovner",
+   "colour": "#4A3A1E",
+   "threads": [
+    "memory",
+    "homecoming"
+   ],
+   "categories": [
+    "documentary"
+   ],
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "A family reunion on a Gullah Geechee island, filmed every summer for nine years.",
+   "makerNote": "Nine summers. Some of the elders in the first reel are gone by the last.",
+   "price": 4.99,
+   "addedAt": "2026-09-01"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Been Here: Black film and TV, and where to watch it</title>
+<meta name="description" content="A weekly programme of Black film and TV, picked by hand, with a plain link to where each title plays on the services you already pay for.">
+<meta name="theme-color" content="#140B16">
+<meta property="og:title" content="Been Here: a weekly programme of Black film and TV">
+<meta property="og:description" content="Seven nights, a double bill and the ten, every Monday. With a plain link to where each title plays.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="data/catalogue.json" as="fetch" crossorigin>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast" id="mast">
+  <a class="mark" href="#/" aria-label="Been Here, home" data-brand="mark">Been Here</a>
+  <nav class="nav top-nav" aria-label="Main"><a href="#/" data-nav="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg><span>Home</span></a><a href="#/me" data-nav="me"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"/></svg><span>You</span></a><a href="#/ten" data-nav="ten"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 4h4v16H4zm6 6h4v10h-4zm6-4h4v14h-4z"/></svg><span>The ten</span></a><a href="#/browse" data-nav="browse"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M10 3a7 7 0 1 0 4.2 12.6l5.1 5.1 1.4-1.4-5.1-5.1A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg><span>Search</span></a></nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <p><span data-brand="foot">Been Here</span>. Black film and TV, and where to watch it. We link out and host nothing. The ten is never paid for.</p>
+  <p class="foot-small">Preview: where-to-watch links, notes and the sponsored spot are samples. <a href="#/about">How it works</a></p>
+</footer>
+<nav class="nav tabbar" aria-label="Main, bottom"><a href="#/" data-nav="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg><span>Home</span></a><a href="#/me" data-nav="me"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"/></svg><span>You</span></a><a href="#/ten" data-nav="ten"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 4h4v16H4zm6 6h4v10h-4zm6-4h4v14h-4z"/></svg><span>The ten</span></a><a href="#/browse" data-nav="browse"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M10 3a7 7 0 1 0 4.2 12.6l5.1 5.1 1.4-1.4-5.1-5.1A7 7 0 0 0 10 3zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg><span>Search</span></a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="sheet" id="servicesSheet" aria-labelledby="sheetTitle"></dialog>
+<dialog class="sheet" id="shareSheet" aria-labelledby="shareTitle"></dialog>
+<dialog class="sheet" id="wrongSheet" aria-labelledby="wrongTitle"></dialog>
+<dialog class="sheet" id="weekSheet" aria-labelledby="weekTitle"></dialog>
+<script src="engine/engine.js"></script>
+<script src="app.js"></script>
+<noscript><p style="padding:24px">Been Here needs JavaScript to show this week's edition.</p></noscript>
+</body>
+</html>

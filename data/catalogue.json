@@ -1,0 +1,5657 @@
+{
+ "_about": "Been Here sample catalogue in the standard format (engine/CONTRACT.md, version 1.1: weekly editions, threads, whyHere, sponsored regions). The first 20 titles are the engine team's sample-catalogue.json unchanged; the rest were converted from earlier sample data. All links, prices and notes are samples (verified: false, noteSource: sample).",
+ "version": 1,
+ "minor": 1,
+ "generatedAt": "2026-11-29T13:00:00Z",
+ "region": "US",
+ "viewer": {
+  "signedIn": false,
+  "member": false
+ },
+ "regions": [
+  {
+   "code": "US",
+   "name": "United States",
+   "short": "US",
+   "currency": "$",
+   "membership": true,
+   "handChecked": false,
+   "note": null
+  },
+  {
+   "code": "GB",
+   "name": "United Kingdom",
+   "short": "UK",
+   "currency": "£",
+   "membership": true,
+   "handChecked": false,
+   "note": null
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "short": "FR",
+   "currency": "€",
+   "membership": false,
+   "handChecked": false,
+   "note": "Membership comes to Europe soon after launch."
+  },
+  {
+   "code": "ZA",
+   "name": "South Africa",
+   "short": "ZA",
+   "currency": "R",
+   "membership": false,
+   "handChecked": false,
+   "note": "Membership comes to Africa one country at a time."
+  },
+  {
+   "code": "NG",
+   "name": "Nigeria",
+   "short": "NG",
+   "currency": "₦",
+   "membership": false,
+   "handChecked": true,
+   "note": "A smaller, hand-checked set while data partnerships are agreed."
+  }
+ ],
+ "services": [
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "home": "https://www.netflix.com",
+   "search": "https://www.netflix.com/search?q={q}",
+   "tone": "#B4232C",
+   "regions": [
+    "FR",
+    "GB",
+    "NG",
+    "US",
+    "ZA"
+   ]
+  },
+  {
+   "id": "hbomax",
+   "name": "HBO Max",
+   "home": "https://www.hbomax.com",
+   "search": "https://www.hbomax.com/search?q={q}",
+   "tone": "#4A2BB8",
+   "regions": [
+    "FR",
+    "US"
+   ]
+  },
+  {
+   "id": "hulu",
+   "name": "Hulu",
+   "home": "https://www.hulu.com",
+   "search": "https://www.hulu.com/search?q={q}",
+   "tone": "#1E8A55",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "prime",
+   "name": "Prime Video",
+   "home": "https://www.primevideo.com",
+   "search": "https://www.primevideo.com/search?phrase={q}",
+   "tone": "#1F6FA8",
+   "regions": [
+    "FR",
+    "GB",
+    "NG",
+    "US",
+    "ZA"
+   ]
+  },
+  {
+   "id": "peacock",
+   "name": "Peacock",
+   "home": "https://www.peacocktv.com",
+   "search": "https://www.peacocktv.com/search?q={q}",
+   "tone": "#2D2D2D",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "disney",
+   "name": "Disney+",
+   "home": "https://www.disneyplus.com",
+   "search": "https://www.disneyplus.com/search?q={q}",
+   "tone": "#173B7A",
+   "regions": [
+    "FR",
+    "GB",
+    "US",
+    "ZA"
+   ]
+  },
+  {
+   "id": "paramount",
+   "name": "Paramount+",
+   "home": "https://www.paramountplus.com",
+   "search": "https://www.paramountplus.com/search/?q={q}",
+   "tone": "#1446A0",
+   "regions": [
+    "FR",
+    "GB",
+    "US"
+   ]
+  },
+  {
+   "id": "criterion",
+   "name": "Criterion Channel",
+   "home": "https://www.criterionchannel.com",
+   "search": "https://www.criterionchannel.com/search?q={q}",
+   "tone": "#3B3B3B",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "mubi",
+   "name": "MUBI",
+   "home": "https://mubi.com",
+   "search": "https://mubi.com/search/films?query={q}",
+   "tone": "#20203A",
+   "regions": [
+    "FR",
+    "GB",
+    "US"
+   ]
+  },
+  {
+   "id": "kanopy",
+   "name": "Kanopy",
+   "home": "https://www.kanopy.com",
+   "search": "https://www.kanopy.com/en/search?query={q}",
+   "tone": "#2A4E6E",
+   "regions": [
+    "US"
+   ]
+  },
+  {
+   "id": "tubi",
+   "name": "Tubi",
+   "home": "https://tubitv.com",
+   "search": "https://tubitv.com/search/{q}",
+   "tone": "#5B2A86",
+   "regions": [
+    "GB",
+    "US"
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple TV",
+   "home": "https://tv.apple.com",
+   "search": "https://tv.apple.com/search?term={q}",
+   "tone": "#4D4D4D",
+   "regions": [
+    "FR",
+    "GB",
+    "NG",
+    "US",
+    "ZA"
+   ]
+  },
+  {
+   "id": "iplayer",
+   "name": "BBC iPlayer",
+   "home": "https://www.bbc.co.uk/iplayer",
+   "search": "https://www.bbc.co.uk/iplayer/search?q={q}",
+   "tone": "#B0306A",
+   "regions": [
+    "GB"
+   ]
+  },
+  {
+   "id": "channel4",
+   "name": "Channel 4",
+   "home": "https://www.channel4.com",
+   "search": "https://www.channel4.com/search?q={q}",
+   "tone": "#3B6E2F",
+   "regions": [
+    "GB"
+   ]
+  },
+  {
+   "id": "itvx",
+   "name": "ITVX",
+   "home": "https://www.itv.com",
+   "search": null,
+   "tone": "#1C3D5A",
+   "regions": [
+    "GB"
+   ]
+  },
+  {
+   "id": "canal",
+   "name": "Canal+",
+   "home": "https://www.canalplus.com",
+   "search": "https://www.canalplus.com/recherche/?q={q}",
+   "tone": "#1A1A1A",
+   "regions": [
+    "FR"
+   ]
+  },
+  {
+   "id": "showmax",
+   "name": "Showmax",
+   "home": "https://www.showmax.com",
+   "search": null,
+   "tone": "#8A2560",
+   "regions": [
+    "NG",
+    "ZA"
+   ]
+  },
+  {
+   "id": "kweli",
+   "name": "Kweli TV",
+   "home": "https://www.kweli.tv",
+   "search": null,
+   "tone": "#6E4A1E",
+   "regions": [
+    "GB",
+    "US"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "slug": "prestige-drama",
+   "name": "Prestige drama",
+   "blurb": "Serious, beautifully made stories that reward your full attention."
+  },
+  {
+   "slug": "international",
+   "name": "International",
+   "blurb": "From Dakar, Lagos, London, Paris, Johannesburg and beyond."
+  },
+  {
+   "slug": "90s-classics",
+   "name": "90s classics",
+   "blurb": "The Love Jones era. The films everyone quotes at the cookout."
+  },
+  {
+   "slug": "comedy",
+   "name": "Comedy",
+   "blurb": "Comedies that still land on the tenth watch."
+  },
+  {
+   "slug": "romance",
+   "name": "Romance",
+   "blurb": "Love stories with real grown-up feeling."
+  },
+  {
+   "slug": "crime",
+   "name": "Crime",
+   "blurb": "Heists, hustles and the price that comes with them."
+  },
+  {
+   "slug": "drama",
+   "name": "Drama",
+   "blurb": "Character, family, place. Stories that stay with you."
+  },
+  {
+   "slug": "thriller",
+   "name": "Thriller",
+   "blurb": "Lock the door and lean in."
+  },
+  {
+   "slug": "horror",
+   "name": "Horror",
+   "blurb": "Scary, smart, and usually about something real."
+  },
+  {
+   "slug": "documentary",
+   "name": "Documentary",
+   "blurb": "True stories, music history and essential viewing."
+  },
+  {
+   "slug": "avant-garde",
+   "name": "Avant-garde",
+   "blurb": "Bold, poetic, unusual films that changed what cinema can do."
+  },
+  {
+   "slug": "music",
+   "name": "Music",
+   "blurb": "Films where the soundtrack is half the story."
+  },
+  {
+   "slug": "family",
+   "name": "Family",
+   "blurb": "Good with the whole couch, grandparents included."
+  },
+  {
+   "slug": "sci-fi-fantasy",
+   "name": "Sci-fi and fantasy",
+   "blurb": "Other worlds, Afrofuturism and myth."
+  },
+  {
+   "slug": "animation",
+   "name": "Animation",
+   "blurb": "Drawn, painted and built frame by frame."
+  }
+ ],
+ "moods": [
+  {
+   "slug": "grown",
+   "name": "Grown and sexy"
+  },
+  {
+   "slug": "laugh",
+   "name": "Laugh out loud"
+  },
+  {
+   "slug": "edge",
+   "name": "Edge of your seat"
+  },
+  {
+   "slug": "raised",
+   "name": "Raised on this"
+  },
+  {
+   "slug": "diaspora",
+   "name": "Across the diaspora"
+  },
+  {
+   "slug": "slow",
+   "name": "Slow burn"
+  },
+  {
+   "slug": "family",
+   "name": "Bring the family"
+  }
+ ],
+ "titles": [
+  {
+   "slug": "love-jones",
+   "title": "Love Jones",
+   "year": 1997,
+   "kind": "film",
+   "runtimeMinutes": 104,
+   "seasons": null,
+   "country": "United States",
+   "place": "Chicago",
+   "language": null,
+   "directors": [
+    "Theodore Witcher"
+   ],
+   "creators": [],
+   "cast": [
+    "Larenz Tate",
+    "Nia Long",
+    "Isaiah Washington",
+    "Bill Bellamy"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Poets, a jazz club and the most grown-up romance of the 90s.",
+   "note": "A poet and a photographer meet at a Chicago spoken-word club and spend the rest of the film pretending they are not falling in love. It is talky, stylish and sexy without trying, and the soundtrack alone is worth the night. If you only watch one thing this week, start here.",
+   "noteSource": "sample",
+   "colour": "#8A3B2E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "brown-sugar",
+    "love-and-basketball",
+    "rye-lane"
+   ],
+   "categories": [
+    "90s-classics",
+    "romance"
+   ],
+   "moods": [
+    "grown",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=Love%20Jones",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Love%20Jones",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "prime",
+      "offer": "rent",
+      "url": "https://www.amazon.co.uk/s?k=Love%20Jones&i=instant-video",
+      "price": "£3.49",
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Love%20Jones",
+      "price": "£3.49",
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Love%20Jones",
+      "price": "€3.99",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com/search?q=Love%20Jones",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Love%20Jones",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "waiting-to-exhale",
+   "title": "Waiting to Exhale",
+   "year": 1995,
+   "kind": "film",
+   "runtimeMinutes": 124,
+   "seasons": null,
+   "country": "United States",
+   "place": "Phoenix",
+   "language": null,
+   "directors": [
+    "Forest Whitaker"
+   ],
+   "creators": [],
+   "cast": [
+    "Whitney Houston",
+    "Angela Bassett",
+    "Loretta Devine",
+    "Lela Rochon"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Four friends in Phoenix, done waiting on men.",
+   "note": "Four friends hold each other up through a year of bad men and good decisions. Angela Bassett setting fire to a car is the scene everyone remembers, and the soundtrack went on to sell millions.",
+   "noteSource": "sample",
+   "colour": "#4B2A55",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "set-it-off",
+    "the-best-man",
+    "love-jones"
+   ],
+   "categories": [
+    "90s-classics",
+    "romance",
+    "drama"
+   ],
+   "moods": [
+    "grown",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Waiting%20to%20Exhale",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Waiting%20to%20Exhale",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Waiting%20to%20Exhale",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "set-it-off",
+   "title": "Set It Off",
+   "year": 1996,
+   "kind": "film",
+   "runtimeMinutes": 123,
+   "seasons": null,
+   "country": "United States",
+   "place": "Los Angeles",
+   "language": null,
+   "directors": [
+    "F. Gary Gray"
+   ],
+   "creators": [],
+   "cast": [
+    "Jada Pinkett",
+    "Queen Latifah",
+    "Vivica A. Fox",
+    "Kimberly Elise"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Four friends, one bank job too many.",
+   "note": "Four women who are tired of being broke and pushed around decide to rob a bank. It is a heist film with a real heart, and Queen Latifah's Cleo is still one of the great 90s characters.",
+   "noteSource": "sample",
+   "colour": "#5A1F2E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "queen-and-slim",
+    "waiting-to-exhale",
+    "friday"
+   ],
+   "categories": [
+    "90s-classics",
+    "crime",
+    "thriller"
+   ],
+   "moods": [
+    "edge",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=Set%20It%20Off",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Set%20It%20Off",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "prime",
+      "offer": "rent",
+      "url": "https://www.amazon.co.uk/s?k=Set%20It%20Off&i=instant-video",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com/search?q=Set%20It%20Off",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Set%20It%20Off",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "friday",
+   "title": "Friday",
+   "year": 1995,
+   "kind": "film",
+   "runtimeMinutes": 91,
+   "seasons": null,
+   "country": "United States",
+   "place": "South Central Los Angeles",
+   "language": null,
+   "directors": [
+    "F. Gary Gray"
+   ],
+   "creators": [],
+   "cast": [
+    "Ice Cube",
+    "Chris Tucker",
+    "Nia Long",
+    "John Witherspoon"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "One day on the porch in South Central. Endlessly quotable.",
+   "note": "Craig just got fired, it is Friday, and he has until ten tonight to pay back a dealer. Nothing much happens and every minute of it is funny. You have heard the lines a hundred times. Hear them again.",
+   "noteSource": "sample",
+   "colour": "#7A5A12",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "house-party",
+    "set-it-off",
+    "boyz-n-the-hood"
+   ],
+   "categories": [
+    "90s-classics",
+    "comedy"
+   ],
+   "moods": [
+    "laugh",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=Friday",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Friday",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com/search?q=Friday",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": []
+  },
+  {
+   "slug": "eves-bayou",
+   "title": "Eve's Bayou",
+   "year": 1997,
+   "kind": "film",
+   "runtimeMinutes": 109,
+   "seasons": null,
+   "country": "United States",
+   "place": "Louisiana",
+   "language": null,
+   "directors": [
+    "Kasi Lemmons"
+   ],
+   "creators": [],
+   "cast": [
+    "Jurnee Smollett",
+    "Samuel L. Jackson",
+    "Lynn Whitfield",
+    "Debbi Morgan"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A Louisiana summer seen through a ten-year-old's eyes. Haunting.",
+   "note": "Ten-year-old Eve sees something she should not, and her family's polished surface starts to crack. Kasi Lemmons' debut is Southern Gothic at its most beautiful, with a little second sight running through it.",
+   "noteSource": "sample",
+   "colour": "#6B4A1F",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "daughters-of-the-dust",
+    "moonlight",
+    "nanny"
+   ],
+   "categories": [
+    "prestige-drama",
+    "90s-classics",
+    "drama"
+   ],
+   "moods": [
+    "slow",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Eve's%20Bayou",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Eve's%20Bayou",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Eve's%20Bayou",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Eve's%20Bayou",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Eve's%20Bayou",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "memory",
+    "spirits"
+   ]
+  },
+  {
+   "slug": "moonlight",
+   "title": "Moonlight",
+   "year": 2016,
+   "kind": "film",
+   "runtimeMinutes": 111,
+   "seasons": null,
+   "country": "United States",
+   "place": "Miami",
+   "language": null,
+   "directors": [
+    "Barry Jenkins"
+   ],
+   "creators": [],
+   "cast": [
+    "Trevante Rhodes",
+    "Mahershala Ali",
+    "Naomie Harris",
+    "André Holland",
+    "Janelle Monáe"
+   ],
+   "honours": "Oscar, Best Picture",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Three chapters of one life in Miami. Best Picture, and it earned it.",
+   "note": "Chiron as a boy, a teenager and a man, trying to work out who he is allowed to be. Gentle, aching and gorgeous to look at. The diner scene near the end is as good as cinema gets.",
+   "noteSource": "sample",
+   "colour": "#2C3E6B",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "eves-bayou",
+    "pose",
+    "atlantics"
+   ],
+   "categories": [
+    "prestige-drama",
+    "drama"
+   ],
+   "moods": [
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Moonlight",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Moonlight",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Moonlight",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Moonlight",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Moonlight",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Moonlight",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "memory",
+    "loops"
+   ]
+  },
+  {
+   "slug": "small-axe",
+   "title": "Small Axe",
+   "year": 2020,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "5 films",
+   "country": "United Kingdom",
+   "place": "West London",
+   "language": null,
+   "directors": [
+    "Steve McQueen"
+   ],
+   "creators": [
+    "Steve McQueen"
+   ],
+   "cast": [
+    "Letitia Wright",
+    "John Boyega",
+    "Shaun Parkes",
+    "Amarah-Jae St. Aubyn"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Five films about West Indian London. Start with Lovers Rock.",
+   "note": "Steve McQueen's anthology follows West Indian Londoners from the late 60s to the mid 80s: a restaurant raided by police, a teenage house party that lasts all night, a policeman trying to change the force from inside. Each film stands alone. Lovers Rock is the one people fall for first.",
+   "noteSource": "sample",
+   "colour": "#3E2A5C",
+   "status": "suggested",
+   "addedOn": "2026-11-03",
+   "related": [
+    "top-boy",
+    "rocks",
+    "i-may-destroy-you"
+   ],
+   "categories": [
+    "prestige-drama",
+    "international",
+    "drama"
+   ],
+   "moods": [
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Small%20Axe",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "iplayer",
+      "offer": "subscription",
+      "url": "https://www.bbc.co.uk/iplayer/search?q=Small%20Axe",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.amazon.fr/s?k=Small%20Axe&i=instant-video",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Small%20Axe",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "i-may-destroy-you",
+   "title": "I May Destroy You",
+   "year": 2020,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "12 episodes",
+   "country": "United Kingdom",
+   "place": "London",
+   "language": null,
+   "directors": [
+    "Michaela Coel",
+    "Sam Miller"
+   ],
+   "creators": [
+    "Michaela Coel"
+   ],
+   "cast": [
+    "Michaela Coel",
+    "Paapa Essiedu",
+    "Weruche Opia"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Funny, brave and unlike anything else on TV.",
+   "note": "A London writer pieces together a night she cannot remember, and the show follows what that does to her work, her friends and her sense of herself. Michaela Coel wrote it, co-directed it and stars in it. It is often very funny, and it never looks away.",
+   "noteSource": "sample",
+   "colour": "#7A2E45",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "black-earth-rising",
+    "insecure",
+    "small-axe"
+   ],
+   "categories": [
+    "prestige-drama",
+    "international",
+    "drama"
+   ],
+   "moods": [
+    "diaspora",
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=I%20May%20Destroy%20You",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "iplayer",
+      "offer": "subscription",
+      "url": "https://www.bbc.co.uk/iplayer/search?q=I%20May%20Destroy%20You",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=I%20May%20Destroy%20You",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com/search?q=I%20May%20Destroy%20You",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": [
+    "homecoming",
+    "loops"
+   ]
+  },
+  {
+   "slug": "daughters-of-the-dust",
+   "title": "Daughters of the Dust",
+   "year": 1991,
+   "kind": "film",
+   "runtimeMinutes": 112,
+   "seasons": null,
+   "country": "United States",
+   "place": "The Sea Islands, South Carolina",
+   "language": null,
+   "directors": [
+    "Julie Dash"
+   ],
+   "creators": [],
+   "cast": [
+    "Cora Lee Day",
+    "Alva Rogers",
+    "Barbara-O",
+    "Trula Hoosier"
+   ],
+   "honours": "First US feature by a Black woman to get a general cinema release",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A Gullah family on the Sea Islands, the day before they head north.",
+   "note": "In 1902, three generations of a Gullah family gather on the beach on the last day before most of them leave for the mainland. It does not tell a story so much as hold a memory. Its images later inspired Beyoncé's Lemonade.",
+   "noteSource": "sample",
+   "colour": "#1F5248",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "killer-of-sheep",
+    "eves-bayou",
+    "atlantics"
+   ],
+   "categories": [
+    "prestige-drama",
+    "90s-classics",
+    "drama",
+    "avant-garde"
+   ],
+   "moods": [
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Daughters%20of%20the%20Dust",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "kweli",
+      "offer": "subscription",
+      "url": "https://www.kweli.tv",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Daughters%20of%20the%20Dust",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "kweli",
+      "offer": "subscription",
+      "url": "https://www.kweli.tv",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Daughters%20of%20the%20Dust",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "kweli",
+     "offer": "subscription",
+     "url": "https://www.kweli.tv",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "memory",
+    "spirits"
+   ]
+  },
+  {
+   "slug": "killer-of-sheep",
+   "title": "Killer of Sheep",
+   "year": 1978,
+   "kind": "film",
+   "runtimeMinutes": 80,
+   "seasons": null,
+   "country": "United States",
+   "place": "Watts, Los Angeles",
+   "language": null,
+   "directors": [
+    "Charles Burnett"
+   ],
+   "creators": [],
+   "cast": [
+    "Henry G. Sanders",
+    "Kaycee Moore",
+    "Charles Bracy"
+   ],
+   "honours": "Library of Congress National Film Registry",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A slaughterhouse worker in Watts, and the small moments that keep him going.",
+   "note": "Stan works at a slaughterhouse and cannot sleep. There is barely a plot, just kids playing in the rubble, a slow dance in the living room and a car that will not start. A landmark of the LA Rebellion filmmakers, and quietly devastating.",
+   "noteSource": "sample",
+   "colour": "#3A3A3A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "daughters-of-the-dust",
+    "moonlight",
+    "eves-bayou"
+   ],
+   "categories": [
+    "prestige-drama",
+    "drama",
+    "avant-garde"
+   ],
+   "moods": [
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Killer%20of%20Sheep",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Killer%20of%20Sheep",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Killer%20of%20Sheep",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "atlanta",
+   "title": "Atlanta",
+   "year": 2016,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "4 seasons",
+   "country": "United States",
+   "place": "Atlanta",
+   "language": null,
+   "directors": [
+    "Hiro Murai"
+   ],
+   "creators": [
+    "Donald Glover"
+   ],
+   "cast": [
+    "Donald Glover",
+    "Brian Tyree Henry",
+    "LaKeith Stanfield",
+    "Zazie Beetz"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Funny, strange and always surprising.",
+   "note": "Earn tries to manage his cousin's rap career and keep his family afloat. Some episodes are sitcom, some are horror, one is a fake late-night talk show. You never know what you will get, and that is the point.",
+   "noteSource": "sample",
+   "colour": "#3D3D1E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "insecure",
+    "get-out",
+    "friday"
+   ],
+   "categories": [
+    "comedy",
+    "drama",
+    "avant-garde"
+   ],
+   "moods": [
+    "laugh"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Atlanta",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Atlanta",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Atlanta",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "insecure",
+   "title": "Insecure",
+   "year": 2016,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "5 seasons",
+   "country": "United States",
+   "place": "South Los Angeles",
+   "language": null,
+   "directors": [
+    "Melina Matsoukas",
+    "Prentice Penny"
+   ],
+   "creators": [
+    "Issa Rae",
+    "Larry Wilmore"
+   ],
+   "cast": [
+    "Issa Rae",
+    "Yvonne Orji",
+    "Jay Ellis",
+    "Natasha Rothwell"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Friendship, dating and work in South LA.",
+   "note": "Issa and Molly are best friends in their late twenties, working out careers and men and each other. It looks better than almost anything else on TV, and the friendship is the real love story.",
+   "noteSource": "sample",
+   "colour": "#7A3A5A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "atlanta",
+    "i-may-destroy-you",
+    "rye-lane"
+   ],
+   "categories": [
+    "comedy",
+    "romance"
+   ],
+   "moods": [
+    "laugh",
+    "grown"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com/search?q=Insecure",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.amazon.co.uk/s?k=Insecure&i=instant-video",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com/search?q=Insecure",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "queen-and-slim",
+   "title": "Queen & Slim",
+   "year": 2019,
+   "kind": "film",
+   "runtimeMinutes": 132,
+   "seasons": null,
+   "country": "United States",
+   "place": "Ohio to Florida",
+   "language": null,
+   "directors": [
+    "Melina Matsoukas"
+   ],
+   "creators": [],
+   "cast": [
+    "Daniel Kaluuya",
+    "Jodie Turner-Smith",
+    "Bokeem Woodbine"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A first date becomes a run across the country.",
+   "note": "A traffic stop goes wrong on a first date, and two strangers go on the run. Written by Lena Waithe, it is a road movie, a love story and a portrait of the South, and it looks incredible.",
+   "noteSource": "sample",
+   "colour": "#5E2A1E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "set-it-off",
+    "poetic-justice",
+    "get-out"
+   ],
+   "categories": [
+    "romance",
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "rent",
+      "url": "https://www.primevideo.com/search?phrase=Queen%20%26%20Slim",
+      "price": "$3.99",
+      "verified": false
+     },
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com/search?q=Queen%20%26%20Slim",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.amazon.co.uk/s?k=Queen%20%26%20Slim&i=instant-video",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "rent",
+     "url": "https://www.primevideo.com/search?phrase=Queen%20%26%20Slim",
+     "price": "$3.99",
+     "verified": false
+    },
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com/search?q=Queen%20%26%20Slim",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "top-boy",
+   "title": "Top Boy",
+   "year": 2011,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "5 seasons",
+   "country": "United Kingdom",
+   "place": "Hackney, East London",
+   "language": null,
+   "directors": [
+    "Yann Demange",
+    "Jonathan van Tulleken"
+   ],
+   "creators": [
+    "Ronan Bennett"
+   ],
+   "cast": [
+    "Ashley Walters",
+    "Kane Robinson",
+    "Jasmine Jobson"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "East London crime drama with real weight behind it.",
+   "note": "Two dealers on a Hackney estate, Dushane and Sully, rise, fall and come back again. It is about money and loyalty, but also housing, policing and who gets to stay in a city. The later Netflix seasons go bigger without losing the ground under them.",
+   "noteSource": "sample",
+   "colour": "#2E3B2A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "small-axe",
+    "city-of-god",
+    "les-miserables"
+   ],
+   "categories": [
+    "international",
+    "crime",
+    "drama"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Top%20Boy",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Top%20Boy",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Top%20Boy",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Top%20Boy",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Top%20Boy",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Top%20Boy",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads and a Black story at its centre.",
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "get-out",
+   "title": "Get Out",
+   "year": 2017,
+   "kind": "film",
+   "runtimeMinutes": 104,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Jordan Peele"
+   ],
+   "creators": [],
+   "cast": [
+    "Daniel Kaluuya",
+    "Allison Williams",
+    "LaKeith Stanfield",
+    "Lil Rel Howery"
+   ],
+   "honours": "Oscar, Best Original Screenplay",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Meeting the parents has never been this scary.",
+   "note": "Chris goes to meet his white girlfriend's family for the weekend. Something is off from the moment he arrives. A horror film, a satire and a crowd-pleaser all at once, and the sunken place is now part of the language.",
+   "noteSource": "sample",
+   "colour": "#1E3A2A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "candyman",
+    "nanny",
+    "sinners"
+   ],
+   "categories": [
+    "thriller",
+    "horror"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com/search?q=Get%20Out",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Get%20Out",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Get%20Out",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.amazon.fr/s?k=Get%20Out&i=instant-video",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com/search?q=Get%20Out",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Get%20Out",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "pose",
+   "title": "Pose",
+   "year": 2018,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "3 seasons",
+   "country": "United States",
+   "place": "New York",
+   "language": null,
+   "directors": [
+    "Janet Mock",
+    "Ryan Murphy"
+   ],
+   "creators": [
+    "Steven Canals",
+    "Ryan Murphy",
+    "Brad Falchuk"
+   ],
+   "cast": [
+    "MJ Rodriguez",
+    "Billy Porter",
+    "Dominique Jackson",
+    "Indya Moore"
+   ],
+   "honours": "Emmy, Lead Actor (Billy Porter)",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Ballroom families in 80s and 90s New York.",
+   "note": "Blanca starts her own house in the ball scene and takes in young people nobody else will. Glamour, grief and found family, with the largest trans cast in TV history. Billy Porter's Pray Tell is a gift.",
+   "noteSource": "sample",
+   "colour": "#6B2A5A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "paris-is-burning",
+    "moonlight",
+    "insecure"
+   ],
+   "categories": [
+    "prestige-drama",
+    "drama",
+    "music"
+   ],
+   "moods": [
+    "grown"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Pose",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Pose",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Pose",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Pose",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": []
+  },
+  {
+   "slug": "atlantics",
+   "title": "Atlantics",
+   "year": 2019,
+   "kind": "film",
+   "runtimeMinutes": 106,
+   "seasons": null,
+   "country": "Senegal",
+   "place": "Dakar",
+   "language": "Wolof and French, with subtitles",
+   "directors": [
+    "Mati Diop"
+   ],
+   "creators": [],
+   "cast": [
+    "Mama Sané",
+    "Amadou Mbow",
+    "Ibrahima Traoré"
+   ],
+   "honours": "Grand Prix, Cannes 2019",
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A love story that turns into a ghost story on the Dakar coast.",
+   "note": "Young men leave Dakar by sea, and the women they leave behind are visited by something they cannot explain. It is a romance, a ghost story and a film about work and migration, all at once. Put your phone down for this one.",
+   "noteSource": "sample",
+   "colour": "#1F4A57",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "mami-wata",
+    "burial-of-kojo",
+    "daughters-of-the-dust"
+   ],
+   "categories": [
+    "prestige-drama",
+    "international",
+    "romance",
+    "avant-garde"
+   ],
+   "moods": [
+    "slow",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Atlantics",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Atlantics",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Atlantics",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Atlantics",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Atlantics",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Atlantics",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": "Atlantique",
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "returning-love",
+    "spirits"
+   ]
+  },
+  {
+   "slug": "rocks",
+   "title": "Rocks",
+   "year": 2019,
+   "kind": "film",
+   "runtimeMinutes": 93,
+   "seasons": null,
+   "country": "United Kingdom",
+   "place": "East London",
+   "language": null,
+   "directors": [
+    "Sarah Gavron"
+   ],
+   "creators": [],
+   "cast": [
+    "Bukky Bakray",
+    "Kosar Ali",
+    "D'angelou Osei Kissiedu"
+   ],
+   "honours": "BAFTA, Rising Star (Bukky Bakray)",
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "A London teenager keeps her little brother safe when their mum disappears.",
+   "note": "Rocks comes home to find her mum gone and a note. She has to keep her little brother out of the system, and her friends close ranks around her. Written with its young cast, and it feels completely real.",
+   "noteSource": "sample",
+   "colour": "#5A2A4A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "girlhood",
+    "small-axe",
+    "top-boy"
+   ],
+   "categories": [
+    "international",
+    "drama",
+    "family"
+   ],
+   "moods": [
+    "diaspora",
+    "family"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Rocks",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Rocks",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Rocks",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads and a Black story at its centre.",
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "lionheart",
+   "title": "Lionheart",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 95,
+   "seasons": null,
+   "country": "Nigeria",
+   "place": "Enugu",
+   "language": "English and Igbo, with subtitles",
+   "directors": [
+    "Genevieve Nnaji"
+   ],
+   "creators": [],
+   "cast": [
+    "Genevieve Nnaji",
+    "Pete Edochie",
+    "Nkem Owoh"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A daughter fights to save the family bus company.",
+   "note": "When her father falls ill, Adaeze has to rescue his bus company, with her very talkative uncle for help. A warm comedy about family business and being taken seriously. Nollywood star Genevieve Nnaji directs too.",
+   "noteSource": "sample",
+   "colour": "#2A5A3A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "the-best-man",
+    "rafiki",
+    "burial-of-kojo"
+   ],
+   "categories": [
+    "international",
+    "comedy",
+    "family"
+   ],
+   "moods": [
+    "family",
+    "laugh",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Lionheart",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Lionheart",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Lionheart",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Lionheart",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Lionheart",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Lionheart",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black director and a Black story at its centre.",
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "blood-and-water",
+   "title": "Blood & Water",
+   "year": 2020,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "4 seasons",
+   "country": "South Africa",
+   "place": "Cape Town",
+   "language": null,
+   "directors": [
+    "Nosipho Dumisa"
+   ],
+   "creators": [
+    "Nosipho Dumisa"
+   ],
+   "cast": [
+    "Ama Qamata",
+    "Khosi Ngema",
+    "Gail Mabalane"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A Cape Town teenager thinks a classmate is her stolen sister.",
+   "note": "Puleng changes schools to get close to a swimming star she believes was taken from her family at birth. A sharp, twisty teen drama with elite-school glamour and a real mystery at its heart.",
+   "noteSource": "sample",
+   "colour": "#1E3A5A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [
+    "tsotsi",
+    "rocks",
+    "lionheart"
+   ],
+   "categories": [
+    "international",
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Blood%20%26%20Water",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": "Here for Black leads, a Black creator and a Black story at its centre.",
+   "threads": []
+  },
+  {
+   "slug": "les-miserables",
+   "title": "Les Misérables",
+   "year": 2019,
+   "kind": "film",
+   "runtimeMinutes": 104,
+   "seasons": null,
+   "country": "France",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Ladj Ly"
+   ],
+   "creators": [],
+   "cast": [
+    "Damien Bonnard",
+    "Alexis Manenti",
+    "Djebril Zonga"
+   ],
+   "honours": null,
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "One hot summer day in the Paris suburbs.",
+   "note": "One hot summer day in the Paris suburbs. Tense from the first minute to the last frame.",
+   "noteSource": "sample",
+   "colour": "#4A2A14",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "crime",
+    "thriller"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Les%20Mis%C3%A9rables",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Les%20Mis%C3%A9rables",
+      "price": "£3.49",
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "canal",
+      "offer": "subscription",
+      "url": "https://www.canalplus.com",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Les%20Mis%C3%A9rables",
+      "price": "R59",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Les%20Mis%C3%A9rables",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "rafiki",
+   "title": "Rafiki",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 83,
+   "seasons": null,
+   "country": "Kenya",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Wanuri Kahiu"
+   ],
+   "creators": [],
+   "cast": [
+    "Samantha Mugatsia",
+    "Sheila Munyiva"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Bright, tender first love in Nairobi, shot in colours that feel like a pop song.",
+   "note": "Bright, tender first love in Nairobi, shot in colours that feel like a pop song.",
+   "noteSource": "sample",
+   "colour": "#6A1F5E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "romance"
+   ],
+   "moods": [
+    "slow",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Rafiki",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Rafiki",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Rafiki",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Rafiki",
+      "price": "€3.99",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Rafiki",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Rafiki",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "girlhood",
+   "title": "Girlhood",
+   "year": 2014,
+   "kind": "film",
+   "runtimeMinutes": 113,
+   "seasons": null,
+   "country": "France",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Céline Sciamma"
+   ],
+   "creators": [],
+   "cast": [
+    "Karidja Touré",
+    "Assa Sylla"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "A teenager finds her crew on the edge of Paris.",
+   "note": "A teenager finds her crew on the edge of Paris. The Diamonds scene alone is worth the night.",
+   "noteSource": "sample",
+   "colour": "#1B3860",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "prestige-drama"
+   ],
+   "moods": [
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Girlhood",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Girlhood",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "canal",
+      "offer": "subscription",
+      "url": "https://www.canalplus.com",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Girlhood",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "tsotsi",
+   "title": "Tsotsi",
+   "year": 2005,
+   "kind": "film",
+   "runtimeMinutes": 94,
+   "seasons": null,
+   "country": "South Africa",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Gavin Hood"
+   ],
+   "creators": [],
+   "cast": [
+    "Presley Chweneyagae",
+    "Terry Pheto"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "A Johannesburg street thief and an unexpected turn.",
+   "note": "A Johannesburg street thief and an unexpected turn. It won the Oscar for best foreign language film.",
+   "noteSource": "sample",
+   "colour": "#4A3A14",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "crime",
+    "prestige-drama"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Tsotsi",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Tsotsi",
+      "price": "£3.49",
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "showmax",
+      "offer": "subscription",
+      "url": "https://www.showmax.com",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Tsotsi",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "black-earth-rising",
+   "title": "Black Earth Rising",
+   "year": 2018,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "8 episodes",
+   "country": "United Kingdom",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Hugo Blick"
+   ],
+   "creators": [],
+   "cast": [
+    "Michaela Coel",
+    "John Goodman",
+    "Noma Dumezweni"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "A legal thriller about justice after the Rwandan genocide, with Michaela Coel at its centre.",
+   "note": "A legal thriller about justice after the Rwandan genocide, with Michaela Coel at its centre.",
+   "noteSource": "sample",
+   "colour": "#163A3A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "thriller",
+    "international",
+    "prestige-drama"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Black%20Earth%20Rising",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "iplayer",
+      "offer": "subscription",
+      "url": "https://www.bbc.co.uk/iplayer/search?q=Black%20Earth%20Rising",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Black%20Earth%20Rising",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Black%20Earth%20Rising",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "burial-of-kojo",
+   "title": "The Burial of Kojo",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 80,
+   "seasons": null,
+   "country": "Ghana",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Blitz Bazawule"
+   ],
+   "creators": [],
+   "cast": [
+    "Cynthia Dankwa",
+    "Joseph Otsiman"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A dreamlike fable told through a daughter’s eyes.",
+   "note": "A dreamlike fable told through a daughter’s eyes. One of the most beautiful films to come out of Ghana.",
+   "noteSource": "sample",
+   "colour": "#2E2258",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "avant-garde",
+    "prestige-drama"
+   ],
+   "moods": [
+    "slow",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Burial%20of%20Kojo",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Burial%20of%20Kojo",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Burial%20of%20Kojo",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Burial%20of%20Kojo",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=The%20Burial%20of%20Kojo",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits",
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "rye-lane",
+   "title": "Rye Lane",
+   "year": 2023,
+   "kind": "film",
+   "runtimeMinutes": 82,
+   "seasons": null,
+   "country": "United Kingdom",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Raine Allen-Miller"
+   ],
+   "creators": [],
+   "cast": [
+    "David Jonsson",
+    "Vivian Oparah"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Two strangers, one long day in South London.",
+   "note": "Two strangers, one long day in South London. Pure joy, and the best cameo of the decade.",
+   "noteSource": "sample",
+   "colour": "#8A2F1E",
+   "status": "suggested",
+   "addedOn": "2026-11-17",
+   "related": [],
+   "categories": [
+    "comedy",
+    "romance",
+    "international"
+   ],
+   "moods": [
+    "laugh",
+    "grown"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Rye%20Lane",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Rye%20Lane",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Rye%20Lane",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Rye%20Lane",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Rye%20Lane",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "best-man",
+   "title": "The Best Man",
+   "year": 1999,
+   "kind": "film",
+   "runtimeMinutes": 120,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Malcolm D. Lee"
+   ],
+   "creators": [],
+   "cast": [
+    "Taye Diggs",
+    "Nia Long",
+    "Morris Chestnut"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A wedding weekend and a novel that tells too much.",
+   "note": "A wedding weekend and a novel that tells too much. Friendship comedy with real heart.",
+   "noteSource": "sample",
+   "colour": "#1F3A55",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "comedy",
+    "romance",
+    "90s-classics"
+   ],
+   "moods": [
+    "laugh",
+    "grown",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=The%20Best%20Man",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=The%20Best%20Man",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=The%20Best%20Man",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "love-and-basketball",
+   "title": "Love & Basketball",
+   "year": 2000,
+   "kind": "film",
+   "runtimeMinutes": 124,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Gina Prince-Bythewood"
+   ],
+   "creators": [],
+   "cast": [
+    "Sanaa Lathan",
+    "Omar Epps"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Childhood neighbours, a lifetime of one-on-one.",
+   "note": "Childhood neighbours, a lifetime of one-on-one. Play for your heart.",
+   "noteSource": "sample",
+   "colour": "#5E1F22",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "romance",
+    "drama"
+   ],
+   "moods": [
+    "grown",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Love%20%26%20Basketball",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Love%20%26%20Basketball",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Love%20%26%20Basketball",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Love%20%26%20Basketball",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Love%20%26%20Basketball",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "brown-sugar",
+   "title": "Brown Sugar",
+   "year": 2002,
+   "kind": "film",
+   "runtimeMinutes": 109,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Rick Famuyiwa"
+   ],
+   "creators": [],
+   "cast": [
+    "Taye Diggs",
+    "Sanaa Lathan",
+    "Mos Def",
+    "Queen Latifah"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A love letter to hip hop and to an old friend.",
+   "note": "A love letter to hip hop and to an old friend. When did you fall in love?",
+   "noteSource": "sample",
+   "colour": "#4A2E14",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "romance",
+    "music"
+   ],
+   "moods": [
+    "grown"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Brown%20Sugar",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Brown%20Sugar",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Brown%20Sugar",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Brown%20Sugar",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Brown%20Sugar",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "poetic-justice",
+   "title": "Poetic Justice",
+   "year": 1993,
+   "kind": "film",
+   "runtimeMinutes": 109,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "John Singleton"
+   ],
+   "creators": [],
+   "cast": [
+    "Janet Jackson",
+    "Tupac Shakur",
+    "Regina King"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A road trip up the California coast with Janet and Tupac, and Maya Angelou’s poems along the way.",
+   "note": "A road trip up the California coast with Janet and Tupac, and Maya Angelou’s poems along the way.",
+   "noteSource": "sample",
+   "colour": "#3E2238",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "romance",
+    "drama",
+    "90s-classics"
+   ],
+   "moods": [
+    "grown",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Poetic%20Justice",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Poetic%20Justice",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Poetic%20Justice",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Poetic%20Justice",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Poetic%20Justice",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "boyz-n-the-hood",
+   "title": "Boyz n the Hood",
+   "year": 1991,
+   "kind": "film",
+   "runtimeMinutes": 112,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "John Singleton"
+   ],
+   "creators": [],
+   "cast": [
+    "Cuba Gooding Jr.",
+    "Laurence Fishburne",
+    "Ice Cube",
+    "Angela Bassett"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Growing up in South Central, and the choices that come with it.",
+   "note": "Growing up in South Central, and the choices that come with it. Singleton was 23 and Oscar-nominated.",
+   "noteSource": "sample",
+   "colour": "#2E2E1F",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "prestige-drama",
+    "crime",
+    "90s-classics"
+   ],
+   "moods": [
+    "raised",
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Boyz%20n%20the%20Hood",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Boyz%20n%20the%20Hood",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Boyz%20n%20the%20Hood",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Boyz%20n%20the%20Hood",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Boyz%20n%20the%20Hood",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "house-party",
+   "title": "House Party",
+   "year": 1990,
+   "kind": "film",
+   "runtimeMinutes": 100,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Reginald Hudlin"
+   ],
+   "creators": [],
+   "cast": [
+    "Christopher Reid",
+    "Christopher Martin",
+    "Robin Harris"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Grounded on party night.",
+   "note": "Grounded on party night. Of course he goes. The dance-off is undefeated.",
+   "noteSource": "sample",
+   "colour": "#1F3A5E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "comedy",
+    "music",
+    "90s-classics"
+   ],
+   "moods": [
+    "laugh",
+    "family",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "tubi",
+      "offer": "free",
+      "url": "https://tubitv.com/search/House%20Party",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=House%20Party",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "tubi",
+     "offer": "free",
+     "url": "https://tubitv.com/search/House%20Party",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": []
+  },
+  {
+   "slug": "black-panther",
+   "title": "Black Panther",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 134,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Ryan Coogler"
+   ],
+   "creators": [],
+   "cast": [
+    "Chadwick Boseman",
+    "Lupita Nyong'o",
+    "Michael B. Jordan",
+    "Letitia Wright"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Wakanda forever.",
+   "note": "Wakanda forever. Big, proud and great with the whole family.",
+   "noteSource": "sample",
+   "colour": "#22224A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "thriller",
+    "sci-fi-fantasy",
+    "family"
+   ],
+   "moods": [
+    "family"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Black%20Panther",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Black%20Panther",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Black%20Panther",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Black%20Panther",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "apple",
+      "offer": "buy",
+      "url": "https://tv.apple.com/search?term=Black%20Panther",
+      "price": "$3.99",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "disney",
+     "offer": "subscription",
+     "url": "https://www.disneyplus.com/search?q=Black%20Panther",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "city-of-god",
+   "title": "City of God",
+   "year": 2002,
+   "kind": "film",
+   "runtimeMinutes": 130,
+   "seasons": null,
+   "country": "Brazil",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Fernando Meirelles",
+    "Kátia Lund"
+   ],
+   "creators": [],
+   "cast": [
+    "Alexandre Rodrigues",
+    "Leandro Firmino",
+    "Seu Jorge"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "Two boys grow up in a Rio favela and take very different roads.",
+   "note": "Two boys grow up in a Rio favela and take very different roads. Electric from the first chicken chase.",
+   "noteSource": "sample",
+   "colour": "#5A3214",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "crime",
+    "prestige-drama"
+   ],
+   "moods": [
+    "edge",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=City%20of%20God",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=City%20of%20God",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=City%20of%20God",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=City%20of%20God",
+      "price": "€3.99",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=City%20of%20God",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=City%20of%20God",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "paris-is-burning",
+   "title": "Paris Is Burning",
+   "year": 1990,
+   "kind": "film",
+   "runtimeMinutes": 71,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Jennie Livingston"
+   ],
+   "creators": [],
+   "cast": [
+    "Pepper LaBeija",
+    "Dorian Corey",
+    "Willi Ninja"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "Ballroom culture in 80s New York, where voguing began.",
+   "note": "Ballroom culture in 80s New York, where voguing began. Everything you love about pop culture starts here.",
+   "noteSource": "sample",
+   "colour": "#4A143E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "documentary",
+    "music"
+   ],
+   "moods": [
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Paris%20Is%20Burning",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Paris%20Is%20Burning",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Paris%20Is%20Burning",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Paris%20Is%20Burning",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Paris%20Is%20Burning",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "thirteenth",
+   "title": "13th",
+   "year": 2016,
+   "kind": "film",
+   "runtimeMinutes": 100,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Ava DuVernay"
+   ],
+   "creators": [],
+   "cast": [],
+   "honours": null,
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "How American prisons grew out of a loophole in the end of slavery.",
+   "note": "How American prisons grew out of a loophole in the end of slavery. Essential viewing.",
+   "noteSource": "sample",
+   "colour": "#1F1F26",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "documentary"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=13th",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=13th",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=13th",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=13th",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=13th",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=13th",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "summer-of-soul",
+   "title": "Summer of Soul",
+   "year": 2021,
+   "kind": "film",
+   "runtimeMinutes": 118,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Questlove"
+   ],
+   "creators": [],
+   "cast": [
+    "Stevie Wonder",
+    "Nina Simone",
+    "Mahalia Jackson"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "The 1969 Harlem Cultural Festival, unseen for 50 years.",
+   "note": "The 1969 Harlem Cultural Festival, unseen for 50 years. Nina Simone will rearrange your insides.",
+   "noteSource": "sample",
+   "colour": "#5A3A0E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "documentary",
+    "music",
+    "family"
+   ],
+   "moods": [
+    "raised",
+    "family"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Summer%20of%20Soul",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Summer%20of%20Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Summer%20of%20Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Summer%20of%20Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Summer%20of%20Soul",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Summer%20of%20Soul",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "disney",
+     "offer": "subscription",
+     "url": "https://www.disneyplus.com/search?q=Summer%20of%20Soul",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "candyman",
+   "title": "Candyman",
+   "year": 1992,
+   "kind": "film",
+   "runtimeMinutes": 99,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Bernard Rose"
+   ],
+   "creators": [],
+   "cast": [
+    "Tony Todd",
+    "Virginia Madsen"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "Say his name five times.",
+   "note": "Say his name five times. Or don’t. Tony Todd made a legend.",
+   "noteSource": "sample",
+   "colour": "#3E1414",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "horror",
+    "90s-classics"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Candyman",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Candyman",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Candyman",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "harder-they-come",
+   "title": "The Harder They Come",
+   "year": 1972,
+   "kind": "film",
+   "runtimeMinutes": 103,
+   "seasons": null,
+   "country": "Jamaica",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Perry Henzell"
+   ],
+   "creators": [],
+   "cast": [
+    "Jimmy Cliff",
+    "Janet Bartley"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "The film that took reggae to the world.",
+   "note": "The film that took reggae to the world. Jimmy Cliff, a gun and a hit record.",
+   "noteSource": "sample",
+   "colour": "#1F4A1F",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "music",
+    "crime",
+    "international"
+   ],
+   "moods": [
+    "raised",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=The%20Harder%20They%20Come",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=The%20Harder%20They%20Come",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=The%20Harder%20They%20Come",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "sugar-cane-alley",
+   "title": "Sugar Cane Alley",
+   "year": 1983,
+   "kind": "film",
+   "runtimeMinutes": 103,
+   "seasons": null,
+   "country": "Martinique",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Euzhan Palcy"
+   ],
+   "creators": [],
+   "cast": [
+    "Garry Cadenat",
+    "Darling Légitimus"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A boy and his grandmother in 1930s Martinique.",
+   "note": "A boy and his grandmother in 1930s Martinique. Euzhan Palcy’s first feature, and a gentle masterpiece.",
+   "noteSource": "sample",
+   "colour": "#4A4A14",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "family",
+    "prestige-drama"
+   ],
+   "moods": [
+    "family",
+    "diaspora",
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Sugar%20Cane%20Alley",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Sugar%20Cane%20Alley",
+      "price": "£3.49",
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "canal",
+      "offer": "subscription",
+      "url": "https://www.canalplus.com",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Sugar%20Cane%20Alley",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory",
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "pariah",
+   "title": "Pariah",
+   "year": 2011,
+   "kind": "film",
+   "runtimeMinutes": 86,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Dee Rees"
+   ],
+   "creators": [],
+   "cast": [
+    "Adepero Oduye",
+    "Kim Wayans",
+    "Aasha Davis"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A Brooklyn teenager works out who she is, out loud.",
+   "note": "A Brooklyn teenager works out who she is, out loud. Dee Rees announced herself here.",
+   "noteSource": "sample",
+   "colour": "#2E1F4A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "drama",
+    "prestige-drama"
+   ],
+   "moods": [
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Pariah",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Pariah",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Pariah",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "returning-love"
+   ]
+  },
+  {
+   "slug": "sorry-to-bother-you",
+   "title": "Sorry to Bother You",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 112,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Boots Riley"
+   ],
+   "creators": [],
+   "cast": [
+    "LaKeith Stanfield",
+    "Tessa Thompson",
+    "Armie Hammer"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A telemarketer finds his “white voice” and things get very, very strange.",
+   "note": "A telemarketer finds his “white voice” and things get very, very strange. Nothing else is like it.",
+   "noteSource": "sample",
+   "colour": "#5A1F4A",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "sci-fi-fantasy",
+    "comedy",
+    "avant-garde"
+   ],
+   "moods": [
+    "laugh",
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Sorry%20to%20Bother%20You",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Sorry%20to%20Bother%20You",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Sorry%20to%20Bother%20You",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Sorry%20to%20Bother%20You",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Sorry%20to%20Bother%20You",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "nope",
+   "title": "Nope",
+   "year": 2022,
+   "kind": "film",
+   "runtimeMinutes": 130,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Jordan Peele"
+   ],
+   "creators": [],
+   "cast": [
+    "Daniel Kaluuya",
+    "Keke Palmer",
+    "Steven Yeun"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Horse wranglers, a strange cloud and the best Keke Palmer performance yet.",
+   "note": "Horse wranglers, a strange cloud and the best Keke Palmer performance yet. Big-sky spectacle.",
+   "noteSource": "sample",
+   "colour": "#14223E",
+   "status": "suggested",
+   "addedOn": "2026-11-14",
+   "related": [],
+   "categories": [
+    "sci-fi-fantasy",
+    "horror",
+    "thriller"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "peacock",
+      "offer": "subscription",
+      "url": "https://www.peacocktv.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Nope",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Nope",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Nope",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "peacock",
+     "offer": "subscription",
+     "url": "https://www.peacocktv.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Nope",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "spider-verse",
+   "title": "Spider-Man: Into the Spider-Verse",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 117,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Bob Persichetti",
+    "Peter Ramsey",
+    "Rodney Rothman"
+   ],
+   "creators": [],
+   "cast": [
+    "Shameik Moore",
+    "Hailee Steinfeld",
+    "Mahershala Ali"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Miles Morales becomes Spider-Man and animation gets reinvented.",
+   "note": "Miles Morales becomes Spider-Man and animation gets reinvented. Fun for every age.",
+   "noteSource": "sample",
+   "colour": "#4A1430",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "animation",
+    "family",
+    "thriller"
+   ],
+   "moods": [
+    "family"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Spider-Man%3A%20Into%20the%20Spider-Verse",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Spider-Man%3A%20Into%20the%20Spider-Verse",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Spider-Man%3A%20Into%20the%20Spider-Verse",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Spider-Man%3A%20Into%20the%20Spider-Verse",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=Spider-Man%3A%20Into%20the%20Spider-Verse",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=Spider-Man%3A%20Into%20the%20Spider-Verse",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Spider-Man%3A%20Into%20the%20Spider-Verse",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  },
+  {
+   "slug": "soul",
+   "title": "Soul",
+   "year": 2020,
+   "kind": "film",
+   "runtimeMinutes": 100,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Pete Docter",
+    "Kemp Powers"
+   ],
+   "creators": [],
+   "cast": [
+    "Jamie Foxx",
+    "Tina Fey",
+    "Angela Bassett"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A jazz teacher gets one more shot at his big night.",
+   "note": "A jazz teacher gets one more shot at his big night. Tender, funny and full of New York.",
+   "noteSource": "sample",
+   "colour": "#1A2E5E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "animation",
+    "family",
+    "music"
+   ],
+   "moods": [
+    "family",
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Soul",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Soul",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "disney",
+     "offer": "subscription",
+     "url": "https://www.disneyplus.com/search?q=Soul",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits",
+    "loops"
+   ]
+  },
+  {
+   "slug": "dahomey",
+   "title": "Dahomey",
+   "year": 2024,
+   "kind": "film",
+   "runtimeMinutes": 68,
+   "seasons": null,
+   "country": "Senegal",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Mati Diop"
+   ],
+   "creators": [],
+   "cast": [],
+   "honours": null,
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "Stolen royal treasures go home from Paris to Benin, and one of them speaks.",
+   "note": "Stolen royal treasures go home from Paris to Benin, and one of them speaks. Winner of the Golden Bear.",
+   "noteSource": "sample",
+   "colour": "#3A2A14",
+   "status": "suggested",
+   "addedOn": "2026-11-11",
+   "related": [],
+   "categories": [
+    "documentary",
+    "avant-garde",
+    "international"
+   ],
+   "moods": [
+    "slow",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Dahomey",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Dahomey",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "mubi",
+      "offer": "subscription",
+      "url": "https://mubi.com/search/films?query=Dahomey",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "mubi",
+     "offer": "subscription",
+     "url": "https://mubi.com/search/films?query=Dahomey",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory",
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "ganja-and-hess",
+   "title": "Ganja & Hess",
+   "year": 1973,
+   "kind": "film",
+   "runtimeMinutes": 110,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Bill Gunn"
+   ],
+   "creators": [],
+   "cast": [
+    "Duane Jones",
+    "Marlene Clark"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A vampire film that is really about faith, desire and survival.",
+   "note": "A vampire film that is really about faith, desire and survival. A lost treasure, now restored.",
+   "noteSource": "sample",
+   "colour": "#3E1422",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "avant-garde",
+    "horror"
+   ],
+   "moods": [
+    "slow"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "criterion",
+      "offer": "subscription",
+      "url": "https://www.criterionchannel.com/search?q=Ganja%20%26%20Hess",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "kanopy",
+      "offer": "subscription",
+      "url": "https://www.kanopy.com/search?query=Ganja%20%26%20Hess",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Ganja%20%26%20Hess",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "criterion",
+     "offer": "subscription",
+     "url": "https://www.criterionchannel.com/search?q=Ganja%20%26%20Hess",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "kanopy",
+     "offer": "subscription",
+     "url": "https://www.kanopy.com/search?query=Ganja%20%26%20Hess",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "spirits"
+   ]
+  },
+  {
+   "slug": "selma",
+   "title": "Selma",
+   "year": 2014,
+   "kind": "film",
+   "runtimeMinutes": 128,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Ava DuVernay"
+   ],
+   "creators": [],
+   "cast": [
+    "David Oyelowo",
+    "Carmen Ejogo",
+    "Oprah Winfrey"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Three months in 1965 that changed the vote.",
+   "note": "Three months in 1965 that changed the vote. David Oyelowo gives Dr King a living, doubting heart.",
+   "noteSource": "sample",
+   "colour": "#3A2E14",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "prestige-drama",
+    "drama"
+   ],
+   "moods": [
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Selma",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Selma",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Selma",
+      "price": "£3.49",
+      "verified": false
+     }
+    ],
+    "FR": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Selma",
+      "price": "€3.99",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Selma",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Selma",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "abbott-elementary",
+   "title": "Abbott Elementary",
+   "year": 2021,
+   "kind": "series",
+   "runtimeMinutes": null,
+   "seasons": "5 seasons",
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Quinta Brunson"
+   ],
+   "creators": [],
+   "cast": [
+    "Quinta Brunson",
+    "Janelle James",
+    "Sheryl Lee Ralph"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Philadelphia teachers doing their best with nothing.",
+   "note": "Philadelphia teachers doing their best with nothing. The warmest comedy on TV.",
+   "noteSource": "sample",
+   "colour": "#1F4A4A",
+   "status": "suggested",
+   "addedOn": "2026-11-07",
+   "related": [],
+   "categories": [
+    "comedy",
+    "family"
+   ],
+   "moods": [
+    "laugh",
+    "family"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Abbott%20Elementary",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Abbott%20Elementary",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "disney",
+      "offer": "subscription",
+      "url": "https://www.disneyplus.com/search?q=Abbott%20Elementary",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Abbott%20Elementary",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": []
+  },
+  {
+   "slug": "the-woman-king",
+   "title": "The Woman King",
+   "year": 2022,
+   "kind": "film",
+   "runtimeMinutes": 135,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Gina Prince-Bythewood"
+   ],
+   "creators": [],
+   "cast": [
+    "Viola Davis",
+    "Thuso Mbedu",
+    "Lashana Lynch"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "The Agojie warriors of Dahomey, led by Viola Davis.",
+   "note": "The Agojie warriors of Dahomey, led by Viola Davis. A proper epic.",
+   "noteSource": "sample",
+   "colour": "#4A2214",
+   "status": "suggested",
+   "addedOn": "2026-11-06",
+   "related": [],
+   "categories": [
+    "thriller",
+    "prestige-drama"
+   ],
+   "moods": [
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Woman%20King",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=The%20Woman%20King",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Woman%20King",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "ZA": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Woman%20King",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "NG": [
+     {
+      "service": "netflix",
+      "offer": "subscription",
+      "url": "https://www.netflix.com/search?q=The%20Woman%20King",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "netflix",
+     "offer": "subscription",
+     "url": "https://www.netflix.com/search?q=The%20Woman%20King",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=The%20Woman%20King",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": []
+  },
+  {
+   "slug": "attack-the-block",
+   "title": "Attack the Block",
+   "year": 2011,
+   "kind": "film",
+   "runtimeMinutes": 88,
+   "seasons": null,
+   "country": "United Kingdom",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Joe Cornish"
+   ],
+   "creators": [],
+   "cast": [
+    "John Boyega",
+    "Jodie Whittaker"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "story"
+   ],
+   "hook": "Aliens land on a South London estate and the local kids fight back.",
+   "note": "Aliens land on a South London estate and the local kids fight back. Boyega’s breakout.",
+   "noteSource": "sample",
+   "colour": "#14303E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "sci-fi-fantasy",
+    "comedy",
+    "international"
+   ],
+   "moods": [
+    "laugh",
+    "edge"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hbomax",
+      "offer": "subscription",
+      "url": "https://www.hbomax.com",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Attack%20the%20Block",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "channel4",
+      "offer": "subscription",
+      "url": "https://www.channel4.com/search?q=Attack%20the%20Block",
+      "price": null,
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hbomax",
+     "offer": "subscription",
+     "url": "https://www.hbomax.com",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Attack%20the%20Block",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": []
+  },
+  {
+   "slug": "supa-modo",
+   "title": "Supa Modo",
+   "year": 2018,
+   "kind": "film",
+   "runtimeMinutes": 74,
+   "seasons": null,
+   "country": "Kenya",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Likarion Wainaina"
+   ],
+   "creators": [],
+   "cast": [
+    "Stycie Waweru",
+    "Marrianne Nungo"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A whole Kenyan village makes a superhero film for a girl who dreams of being one.",
+   "note": "A whole Kenyan village makes a superhero film for a girl who dreams of being one. Bring tissues.",
+   "noteSource": "sample",
+   "colour": "#3A1F5E",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "international",
+    "family"
+   ],
+   "moods": [
+    "family",
+    "diaspora"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Supa%20Modo",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Supa%20Modo",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Supa%20Modo",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "homecoming"
+   ]
+  },
+  {
+   "slug": "kokomo-city",
+   "title": "Kokomo City",
+   "year": 2023,
+   "kind": "film",
+   "runtimeMinutes": 73,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "D. Smith"
+   ],
+   "creators": [],
+   "cast": [],
+   "honours": null,
+   "qualifies": [
+    "creator",
+    "story"
+   ],
+   "hook": "Four Black trans women talk sex work, safety and joy, straight to camera.",
+   "note": "Four Black trans women talk sex work, safety and joy, straight to camera. Funny, frank and shot in gorgeous black and white.",
+   "noteSource": "sample",
+   "colour": "#1F1F1F",
+   "status": "suggested",
+   "addedOn": "2026-11-03",
+   "related": [],
+   "categories": [
+    "documentary"
+   ],
+   "moods": [
+    "grown"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "hulu",
+      "offer": "subscription",
+      "url": "https://www.hulu.com/search?q=Kokomo%20City",
+      "price": null,
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Kokomo%20City",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "hulu",
+     "offer": "subscription",
+     "url": "https://www.hulu.com/search?q=Kokomo%20City",
+     "price": null,
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "memory"
+   ]
+  },
+  {
+   "slug": "juice",
+   "title": "Juice",
+   "year": 1992,
+   "kind": "film",
+   "runtimeMinutes": 95,
+   "seasons": null,
+   "country": "United States",
+   "place": null,
+   "language": null,
+   "directors": [
+    "Ernest R. Dickerson"
+   ],
+   "creators": [],
+   "cast": [
+    "Omar Epps",
+    "Tupac Shakur",
+    "Jermaine Hopkins",
+    "Khalil Kain"
+   ],
+   "honours": null,
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Four Harlem friends and one bad idea.",
+   "note": "Four Harlem friends and one bad idea. Tupac is terrifying.",
+   "noteSource": "sample",
+   "colour": "#3A2A10",
+   "status": "suggested",
+   "addedOn": null,
+   "related": [],
+   "categories": [
+    "crime",
+    "thriller",
+    "90s-classics"
+   ],
+   "moods": [
+    "edge",
+    "raised"
+   ],
+   "watch": {
+    "US": [
+     {
+      "service": "prime",
+      "offer": "subscription",
+      "url": "https://www.primevideo.com/search?phrase=Juice",
+      "price": null,
+      "verified": false
+     },
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Juice",
+      "price": "$3.99",
+      "verified": false
+     }
+    ],
+    "GB": [
+     {
+      "service": "apple",
+      "offer": "rent",
+      "url": "https://tv.apple.com/search?term=Juice",
+      "price": "£3.49",
+      "verified": false
+     }
+    ]
+   },
+   "watchHere": [
+    {
+     "service": "prime",
+     "offer": "subscription",
+     "url": "https://www.primevideo.com/search?phrase=Juice",
+     "price": null,
+     "verified": false
+    },
+    {
+     "service": "apple",
+     "offer": "rent",
+     "url": "https://tv.apple.com/search?term=Juice",
+     "price": "$3.99",
+     "verified": false
+    }
+   ],
+   "originalTitle": null,
+   "whyHere": null,
+   "threads": [
+    "loops"
+   ]
+  }
+ ],
+ "lists": [
+  {
+   "slug": "top-10-week-1",
+   "name": "The Top 10",
+   "kind": "top10",
+   "intro": "Ten to start with, from the starter list. Sample ranking until William sets the real one.",
+   "strap": "Ten to start with",
+   "colour": "#8A3B2E",
+   "edition": 1,
+   "weekOf": "2026-11-30",
+   "membersOnly": false,
+   "publicFrom": null,
+   "sponsored": false,
+   "locked": false,
+   "titles": [
+    "love-jones",
+    "moonlight",
+    "small-axe",
+    "atlantics",
+    "i-may-destroy-you",
+    "insecure",
+    "eves-bayou",
+    "get-out",
+    "top-boy",
+    "set-it-off"
+   ],
+   "threads": [],
+   "place": null,
+   "notes": {}
+  },
+  {
+   "slug": "top-10-week-2",
+   "name": "The Top 10, next week",
+   "kind": "top10",
+   "intro": "Members see next week’s Top 10 first. Sample ranking.",
+   "strap": "Members see it first",
+   "colour": "#3E2A5C",
+   "edition": 2,
+   "weekOf": "2026-12-07",
+   "membersOnly": false,
+   "publicFrom": "2026-12-07T05:00:00Z",
+   "sponsored": false,
+   "locked": true,
+   "titles": [],
+   "threads": [],
+   "place": null,
+   "notes": {},
+   "_previewTitles": [
+    "daughters-of-the-dust",
+    "atlanta",
+    "pose",
+    "queen-and-slim",
+    "waiting-to-exhale",
+    "rocks",
+    "killer-of-sheep",
+    "friday",
+    "blood-and-water",
+    "moonlight"
+   ]
+  },
+  {
+   "slug": "across-the-diaspora",
+   "name": "Across the diaspora",
+   "kind": "curated",
+   "intro": "London, Dakar, Lagos and Cape Town, no flight needed.",
+   "strap": "London to Lagos to Dakar",
+   "colour": "#1F4A57",
+   "edition": null,
+   "weekOf": null,
+   "membersOnly": false,
+   "publicFrom": null,
+   "sponsored": false,
+   "locked": false,
+   "titles": [
+    "small-axe",
+    "atlantics",
+    "rocks",
+    "top-boy",
+    "blood-and-water",
+    "i-may-destroy-you"
+   ],
+   "threads": [
+    "leaving-home"
+   ],
+   "place": "London, Dakar, Lagos and Cape Town",
+   "notes": {
+    "small-axe": "Start with Lovers Rock.",
+    "atlantics": "Watch it late, with the lights off."
+   }
+  },
+  {
+   "slug": "deep-cuts-avant-garde",
+   "name": "Deep cuts: films that break the rules",
+   "kind": "deepcut",
+   "intro": "For members: the films the others came from.",
+   "strap": "Members only",
+   "colour": "#3A3A3A",
+   "edition": null,
+   "weekOf": null,
+   "membersOnly": true,
+   "publicFrom": null,
+   "sponsored": false,
+   "locked": true,
+   "titles": [],
+   "threads": [],
+   "place": null,
+   "notes": {},
+   "_previewTitles": [
+    "killer-of-sheep",
+    "daughters-of-the-dust",
+    "eves-bayou",
+    "atlantics",
+    "moonlight"
+   ]
+  }
+ ],
+ "sponsored": [
+  {
+   "id": 1,
+   "title": "lionheart",
+   "partner": "Sample partner",
+   "line": "Nollywood’s sharpest family comedy, now streaming.",
+   "label": "Sponsored",
+   "placement": "home",
+   "category": null,
+   "sponsored": true,
+   "endsAt": "2026-12-31T00:00:00Z",
+   "regions": [
+    "US",
+    "GB",
+    "NG"
+   ]
+  }
+ ],
+ "ctas": {
+  "member.pitch": "Tell me when it lands on my services.",
+  "member.join": "Become a member",
+  "member.price_note": "Browsing is always free. Membership adds alerts, members-only lists and early Top 10s.",
+  "watch.button": "Watch on {service}",
+  "services.ask": "Which services do you have?",
+  "alert.on": "We will tell you when it lands",
+  "signin.prompt": "Sign in with your email. We will send you a link."
+ },
+ "membershipPrices": {
+  "US": {
+   "currency": "USD",
+   "monthly": {
+    "amount": 199,
+    "label": "$1.99 a month"
+   },
+   "yearly": {
+    "amount": 1999,
+    "label": "$19.99 a year"
+   }
+  },
+  "GB": {
+   "currency": "USD",
+   "monthly": {
+    "amount": 199,
+    "label": "$1.99 a month"
+   },
+   "yearly": {
+    "amount": 1999,
+    "label": "$19.99 a year"
+   }
+  }
+ },
+ "editions": [
+  {
+   "number": 1,
+   "weekOf": "2026-11-30",
+   "coverLine": "Love that comes back",
+   "openingNote": "Seven nights about lovers, ancestors and the people who return to us. Watch one a night, in order, or start wherever you like.",
+   "threads": [
+    "memory",
+    "returning-love",
+    "spirits",
+    "homecoming",
+    "loops"
+   ],
+   "lists": [
+    "top-10-week-1",
+    "top-10-week-2"
+   ],
+   "membersOnly": false,
+   "publicFrom": null,
+   "locked": false,
+   "items": [
+    {
+     "title": "daughters-of-the-dust",
+     "role": "night",
+     "note": "Begin with the elders. A family on the Sea Islands, 1902, the night before they leave, with the dead looking on."
+    },
+    {
+     "title": "love-jones",
+     "role": "night",
+     "note": "A Chicago romance told in poems and second chances. Two people keep circling back."
+    },
+    {
+     "title": "atlantics",
+     "role": "night",
+     "note": "The heart of the week. Young men lost at sea come back to Dakar to finish what they started, in love and in debt."
+    },
+    {
+     "title": "eves-bayou",
+     "role": "night",
+     "note": "A girl remembers one summer, and isn't sure her memory is telling the truth. Second sight runs in this family."
+    },
+    {
+     "title": "rye-lane",
+     "role": "night",
+     "note": "Lighter, for a Friday. One long day in south London that feels like a whole relationship."
+    },
+    {
+     "title": "ganja-and-hess",
+     "role": "night",
+     "note": "The late show. An uncanny love story about hunger, faith and what never dies."
+    },
+    {
+     "title": "moonlight",
+     "role": "night",
+     "note": "Close on three lifetimes of one man. The same love waiting at the end of each one."
+    },
+    {
+     "title": "sugar-cane-alley",
+     "role": "double-bill",
+     "note": "Then: Martinique, 1931. A boy holds his family together while the grown-ups fail him."
+    },
+    {
+     "title": "rocks",
+     "role": "double-bill",
+     "note": "Now: east London, 2019. A girl does the same. Watch them back to back and they rhyme."
+    }
+   ]
+  }
+ ]
+}
