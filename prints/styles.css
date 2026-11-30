@@ -357,8 +357,7 @@ body{background:radial-gradient(120% 60% at 80% -10%,#3A1C3E 0%,transparent 60%)
 .rank-tag{flex:none;width:3.4em;font:italic 400 1rem/1 var(--display);color:var(--pink)}
 .stamp-no,.big-no{display:none}
 
-/* ===================== Room to breathe, and movement =====================
-   One memorable thing: the stage, a projector that changes reels through the week's seven nights.
+/* ===================== Room to breathe, and movement ==============   One memorable thing: the stage, a projector that changes reels through the week's seven nights.
    Everything else is quieter and given space. */
 :root{--card-w:clamp(150px,42vw,230px);--row-gap:clamp(56px,10vw,104px)}
 .cover,.hero{display:none}
@@ -558,8 +557,7 @@ body{background:radial-gradient(120% 60% at 80% -10%,#3A1C3E 0%,transparent 60%)
 .block .row-head{padding:0}
 #stageCopy .hero-acts .btn{white-space:normal;line-height:1.15;text-align:center}
 
-/* ===================== Prints: the marketplace =====================
-   A print is a film you buy here and keep. Its signatures: the edge code printed along the top of the poster
+/* ===================== Prints: the marketplace ==============   A print is a film you buy here and keep. Its signatures: the edge code printed along the top of the poster
    (city and year, like the lettering on the edge of film stock) and a ticket stub with the price under it.
    The one moving thing on the Prints page is the premiere poster's slow drift. */
 :root{--maker:#F2B8C6;--fee:rgba(242,216,222,.3);--us:#B7A3DA}
@@ -706,3 +704,9 @@ body{background:radial-gradient(120% 60% at 80% -10%,#3A1C3E 0%,transparent 60%)
 }
 .back-acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px var(--gutter) 0}
 .block .flow,.block .back-acts{margin-left:0;margin-right:0}
+/* ---------- Suggestions: a say in what leans your way ---------- */
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;border:1px solid var(--line);background:rgba(251,234,238,.04);margin:4px 0 10px}
+.seg-o{border:0;background:none;color:var(--text);font:inherit;padding:8px 18px;border-radius:999px;cursor:pointer;opacity:.7;transition:background .25s,opacity .25s}
+.seg-o.on{background:var(--text);color:var(--bg,#140B16);opacity:1}
+.seg-o:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#why{scroll-margin-top:80px}

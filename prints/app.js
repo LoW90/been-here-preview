@@ -116,14 +116,48 @@ function metaDots(t){ return [t.year, t.type==="series"?"Series":"Film", rt(t), 
 /* ---------- picking and ordering (the "algorithm", kept simple and explainable) ----------
    1. What you can play now on services you pay for comes first.
    2. Then titles that share threads or genres with what you looked at recently.
-   3. Hand-ranked things (the ten, the seven nights) are never reordered: no one, including you, changes the ten. */
+   3. Hand-ranked things (the ten, the seven nights) are never reordered: no one, including you, changes the ten.
+   Guard rails so it never narrows to one lane:
+   - Only one row on the home page ("Because you looked at") is shaped by taste; the rest are the same for everyone.
+   - No genre fills more than a third of any personal row (spread()).
+   - "Something different" shows what the person hasn't been opening.
+   - Under You, people can see why, turn suggestions down or off, and reset in one tap. */
+function suggestMode(){ return get("suggest","on"); }   /* on | fewer | off */
+var BROAD={drama:1,international:1,"prestige-drama":1};
+function genres(t){ return t.categories.filter(function(c){ return !BROAD[c]; }); }
+function decade(t){ return Math.floor(t.year/10)*10; }
+/* Pick n from an ordered list so no genre, country or decade takes more than a third of the row. */
+function spread(list, n){
+  var cap=Math.max(1,Math.ceil(n/3)), seen={}, out=[], rest=[];
+  function keys(t){ return genres(t).map(function(g){return "g:"+g;}).concat(["c:"+t.countryName,"d:"+decade(t)]); }
+  list.forEach(function(t){ if(out.length>=n) return;
+    var k=keys(t), over=k.some(function(x){ return x.charAt(0)==="g" ? (seen[x]||0)>=cap : (seen[x]||0)>=Math.max(cap, Math.ceil(n/2)); });
+    if(over){ rest.push(t); return; }
+    k.forEach(function(x){ seen[x]=(seen[x]||0)+1; }); out.push(t); });
+  return out.length>=Math.min(n,4) ? out : out.concat(rest).slice(0,n);
+}
+/* What the person has been leaning toward, for the "why" under You. */
+function leanings(){
+  var c={}; visited().slice(0,8).forEach(function(id){ var o=title(id); if(o) genres(o).forEach(function(g){ c[g]=(c[g]||0)+1; }); });
+  return Object.keys(c).sort(function(a,b){ return c[b]-c[a]; }).slice(0,3);
+}
+function catName(id){ var c=(DATA.categories||[]).filter(function(x){return x.id===id;})[0]; return c?c.name:id; }
+function different(n){
+  var lean=leanings(), seenC={}, seenD={};
+  visited().slice(0,8).forEach(function(id){ var o=title(id); if(o){ seenC[o.countryName]=1; seenD[decade(o)]=1; } });
+  var pool=DATA.titles.filter(function(t){ return ways(t).length && visited().indexOf(t.id)<0 && !genres(t).some(function(g){ return lean.indexOf(g)>-1; }); })
+    .map(function(t,i){ return {t:t,s:(seenC[t.countryName]?0:2)+(seenD[decade(t)]?0:1)-affinity(t),i:i}; })
+    .sort(function(a,b){ return (b.s-a.s)||(a.i-b.i); }).map(function(x){ return x.t; });
+  return spread(pool,n);
+}
 function affinity(t){
+  if(suggestMode()==="off") return 0;
   var v=visited().slice(0,8), s=0;
   v.forEach(function(id,i){ var o=title(id); if(!o||o.id===t.id) return; var w=1-i*0.1;
     t.threads.forEach(function(k){ if(o.threads.indexOf(k)>-1) s+=2*w; });
     t.categories.forEach(function(c){ if(c!=="drama" && o.categories.indexOf(c)>-1) s+=w; });
     if((o.related||[]).indexOf(t.id)>-1) s+=3*w; });
-  return s;
+  return suggestMode()==="fewer" ? s*0.4 : s;
 }
 function rank(list){
   return list.map(function(t,i){ var w=ways(t)[0]; return {t:t,i:i,s:(onMine(t)?10:0)+(w&&w.kind==="free"?2:0)+(w?1:0)+affinity(t)}; })
@@ -194,9 +228,15 @@ function todayIdx(){ return (new Date().getDay()+6)%7; }
 function pageHome(){
   var e=current(), ti=0, mine=myServices();
   var playable=DATA.titles.filter(function(x){ return ways(x).length; });
-  var forYou=rank(mine.length ? playable.filter(onMine) : playable).slice(0,12);
-  var v=visited().filter(function(id){return title(id);});
-  var because = v.length ? rank(DATA.titles.filter(function(x){ return v.indexOf(x.id)<0 && affinity(x)>0; })).slice(0,10) : [];
+  var forYou=spread(rank(mine.length ? playable.filter(onMine) : playable), 12);
+  var v=visited().filter(function(id){return title(id);}), mode=suggestMode();
+  var because = (v.length && mode!=="off") ? spread(rank(DATA.titles.filter(function(x){ return v.indexOf(x.id)<0 && affinity(x)>0; })), mode==="fewer"?5:9) : [];
+  var other = (v.length>=2 && mode!=="off") ? different(9) : [];
+  /* The wide shelf: the same for everyone, mixing countries, decades and genres. */
+  var wide = (function(){ var by={}, out=[];
+    playable.slice().sort(function(a,b){ return (a.countryName==="United States")-(b.countryName==="United States") || a.year-b.year; })
+      .forEach(function(t){ var k=t.countryName+decade(t); if(!by[k]){ by[k]=1; out.push(t); } });
+    return spread(out,12); })();
   var db=e.doubleBill, p=prices();
 
   /* The stage: the week's seven nights, one at a time, like a projector changing reels. */
@@ -238,7 +278,9 @@ function pageHome(){
   printsRow()+
   threads+
   (v.length ? rail("You’ve been here", v.slice(0,12).map(function(id){ return card(title(id)); })) : "")+
-  (because.length ? rail("Because you looked at "+esc(title(v[0]).title), because.map(function(x){ return card(x); })) : "")+
+  (because.length ? rail("Because you looked at "+esc(title(v[0]).title), because.map(function(x){ return card(x); }), {action:'<a class="row-link" href="#/me?why">Why '+icon("chev")+'</a>'}) : "")+
+  (other.length ? rail("Something different", other.map(function(x){ return card(x); })) : "")+
+  rail("Far and wide", wide.map(function(x){ return card(x,{label:x.countryName+" · "+x.year}); }))+
   sponsoredSpot()+
   '<section class="row"><div class="row-head"><h2>Browse by genre</h2></div><nav class="chip-row" aria-label="Genres">'+DATA.categories.map(function(c){ return '<a class="chip" href="#/browse?genre='+c.id+'">'+esc(c.name)+'</a>'; }).join("")+'</nav></section>'+
   DATA.lists.filter(function(l){ return !(l.locked && !member()); }).map(function(l){
@@ -507,6 +549,7 @@ function pageMe(){
       : p ? '<a class="join-strip" href="#/member"><span><b>Get told when it lands on yours</b><small>'+esc(p.monthly.label)+' or '+esc(p.yearly.label)+'</small></span><span class="btn small">Join</span></a>'
           : '<p class="soft">Membership is coming to '+esc(inRegion())+'. Everything else is free.</p>')+'</section>'+
     (waiting.length?rail("Waiting for", waiting.map(function(id){ return card(title(id)); })):"")+
+    whyBlock()+
     (v.length?rail("You’ve been here", v.slice(0,20).map(function(id){ return card(title(id)); })):"")+
     '<section class="block links"><a href="#/sell">Sell your film here '+icon("chev")+'</a><a href="#/editions">Past editions '+icon("chev")+'</a><a href="#/about">How it works '+icon("chev")+'</a></section>';
 }
@@ -554,6 +597,16 @@ function openWeek(id, day){
     $("#weekGrid",d).addEventListener("click",function(ev){ var b=ev.target.closest("[data-pick]"); if(!b) return; setWeek(day,b.dataset.pick); d.close(); toast("Added to "+DAYS[day]+"."); route(); });
   }
   if(!d.open){ try{ d.showModal(); }catch(e){ d.setAttribute("open",""); } }
+}
+/* Why you see what you see, and a say in it. */
+function whyBlock(){
+  var mode=suggestMode(), v=visited().filter(function(id){return title(id);}).slice(0,3), lean=leanings();
+  var opts=[["on","On"],["fewer","Fewer"],["off","Off"]];
+  return '<section class="block" id="why"><div class="row-head"><h2 class="h-small">Suggestions</h2>'+(visited().length?'<button class="chip" type="button" data-reset-suggest>Start fresh</button>':'')+'</div>'+
+    '<div class="seg" role="radiogroup" aria-label="Suggestions">'+opts.map(function(o){ return '<button type="button" role="radio" class="seg-o'+(mode===o[0]?" on":"")+'" aria-checked="'+(mode===o[0])+'" data-suggest="'+o[0]+'">'+o[1]+'</button>'; }).join("")+'</div>'+
+    '<p class="soft">'+(mode==="off" ? 'Off. Everyone sees the same shelves.'
+      : v.length ? 'From what you opened: '+v.map(function(id){ return esc(title(id).title); }).join(", ")+'.'+(lean.length?' Leaning toward '+lean.map(function(g){ return esc(catName(g).toLowerCase()); }).join(", ")+'.':'')+' No genre fills more than a third of a row.'
+      : 'Nothing yet. Open a few titles and one row will lean your way.')+'</p></section>';
 }
 function myWeekBlock(){
   var w=week(), filled=Object.keys(w).length;
@@ -624,7 +677,7 @@ function adaptShop(s){
   var S={ byId:{}, makers:{}, split:s.split, licence:s.licence, featured:s.featured, prices:s.prices, spotlight:s.spotlight||null };
   (s.makers||[]).forEach(function(m){ S.makers[m.slug]=m; });
   S.prints=(s.prints||[]).map(function(p){
-    var o=Object.assign({},p,{ id:p.slug, qualifies:(p.qualifies||[]).map(function(q){return QUAL[q]||q;}), threads:(p.threads||[]).filter(function(k){return THREADS[k];}) });
+    var o=Object.assign({},p,{ id:p.slug, countryName:p.country, qualifies:(p.qualifies||[]).map(function(q){return QUAL[q]||q;}), threads:(p.threads||[]).filter(function(k){return THREADS[k];}) });
     S.byId[o.id]=o; return o; });
   /* Preview listings (a real filmmaker's work shown with no agreement) never enter the shop's rows, checkout or You. */
   S.all=S.prints; S.prints=S.all.filter(function(p){ return !p.preview; }); S.previews=S.all.filter(function(p){ return p.preview; });
@@ -639,13 +692,15 @@ function money(price){
   var sp=SHOP.split, fee=Math.round((price*sp.cardFeePercent+sp.cardFeeFixed)*100)/100, maker=Math.floor(price*sp.filmmakerShare*100)/100;
   return { maker:maker, fee:fee, us:Math.round((price-maker-fee)*100)/100 };
 }
-/* Prints that share threads or genres with what the viewer looked at come first, then the newest. */
+/* Prints that share threads or genres with what the viewer looked at come first, then the newest.
+   Same guard rails as the rest of the site: taste counts less on Fewer and not at all on Off. */
 function rankPrints(list){
+  var mode=suggestMode(), wt=mode==="off"?0:mode==="fewer"?0.4:1;
   var v=visited().slice(0,8).map(title).filter(Boolean);
   function aff(p){ var s=0; v.forEach(function(o,i){ var w=1-i*0.1;
     p.threads.forEach(function(k){ if(o.threads.indexOf(k)>-1) s+=2*w; });
     p.categories.forEach(function(c){ if(c!=="drama" && o.categories.indexOf(c)>-1) s+=w; }); }); return s; }
-  return list.map(function(p,i){ return {p:p,s:aff(p),i:i}; }).sort(function(a,b){ return (b.s-a.s)||(b.p.addedAt>a.p.addedAt?1:b.p.addedAt<a.p.addedAt?-1:a.i-b.i); }).map(function(x){ return x.p; });
+  return list.map(function(p,i){ return {p:p,s:aff(p)*wt,i:i}; }).sort(function(a,b){ return (b.s-a.s)||(b.p.addedAt>a.p.addedAt?1:b.p.addedAt<a.p.addedAt?-1:a.i-b.i); }).map(function(x){ return x.p; });
 }
 /* A print's card: the poster with its edge code (city and year, as printed along the edge of film stock),
    and a ticket stub under it with the price, or "Yours" once bought. */
@@ -664,7 +719,7 @@ function buyBtn(p, big){
 function printsRow(){
   if(!SHOP) return "";
   return '<section class="row prints-row"><div class="row-head"><h2>Prints, to keep</h2><a class="row-link" href="#/prints">All prints '+icon("chev")+'</a></div>'+
-    '<div class="rail" role="list">'+rankPrints(SHOP.prints).slice(0,10).map(function(p){ return '<div role="listitem">'+pcard(p)+'</div>'; }).join("")+'</div></section>';
+    '<div class="rail" role="list">'+spread(rankPrints(SHOP.prints),10).map(function(p){ return '<div role="listitem">'+pcard(p)+'</div>'; }).join("")+'</div></section>';
 }
 function pRail(head, list, action){ return rail(head, list.map(function(p){ return pcard(p); }), {action:action, cls:"prints-row"}); }
 
@@ -729,7 +784,7 @@ function pagePrint(id){
   if(!p){ main.innerHTML='<section class="narrow"><h1>Not found</h1><p>This print may have been taken down by its filmmaker.</p><a class="btn" href="#/prints">All prints</a></section>'; return; }
   var m=makerOf(p), own=owns(p.id), saved=MARKET.saved().indexOf(p.id)>-1, s=money(p.price||SHOP.prices.feature);
   var more=SHOP.all.filter(function(o){ return o.maker===p.maker && o.id!==p.id; });
-  var like=rankPrints(SHOP.prints.filter(function(o){ return o.maker!==p.maker && (o.threads.some(function(k){return p.threads.indexOf(k)>-1;}) || o.categories.some(function(c){return p.categories.indexOf(c)>-1;})); })).slice(0,10);
+  var like=spread(rankPrints(SHOP.prints.filter(function(o){ return o.maker!==p.maker && (o.threads.some(function(k){return p.threads.indexOf(k)>-1;}) || o.categories.some(function(c){return p.categories.indexOf(c)>-1;})); })),8);
   var kin=rank(DATA.titles.filter(function(t){ return t.threads.some(function(k){return p.threads.indexOf(k)>-1;}) || t.categories.some(function(c){return c!=="drama"&&p.categories.indexOf(c)>-1;}); })).slice(0,10);
   var pct=function(x){ return (x/p.price*100).toFixed(1)+"%"; };
   main.innerHTML=
@@ -940,6 +995,7 @@ function route(){
   document.title = t ? t.title+" ("+t.year+"), where to watch: "+NAME : pp ? pp.title+" ("+pp.year+"), a print on "+NAME : seg[0]==="prints" ? "Prints: "+NAME : NAME+": Black film and TV, and where to watch it";
   if(stopPlayer && seg[0]!=="play") stopPlayer();
   if(route._ran) { window.scrollTo(0,0); main.focus({preventScroll:true}); }
+  if(seg[0]==="me" && params.has("why")){ var wy=$("#why"); if(wy) wy.scrollIntoView({block:"start"}); }
   route._ran=true;
   onScrollDim();
 }
@@ -952,7 +1008,7 @@ function go(){
 
 /* ---------- one delegated click handler ---------- */
 document.addEventListener("click",function(ev){
-  var el=ev.target.closest("[data-alert],[data-out],[data-list],[data-open-services],[data-wrong],[data-share],[data-share-ten],[data-week],[data-week-day],[data-clear-week],[data-buy],[data-gift],[data-save],[data-share-print],[data-download],[data-scroll]");
+  var el=ev.target.closest("[data-alert],[data-out],[data-list],[data-open-services],[data-wrong],[data-share],[data-share-ten],[data-week],[data-week-day],[data-clear-week],[data-suggest],[data-reset-suggest],[data-buy],[data-gift],[data-save],[data-share-print],[data-download],[data-scroll]");
   var tapped=ev.target.closest&&ev.target.closest("a.card,a.slide");
   if(tapped){ document.querySelectorAll("[style*='view-transition-name']").forEach(function(x){ x.style.viewTransitionName=""; }); document.querySelectorAll(".vt").forEach(function(x){ x.style.viewTransitionName="none"; }); var ta=tapped.querySelector(".art"); if(ta) ta.style.viewTransitionName="poster"; }
   if(!el) return;
@@ -972,6 +1028,8 @@ document.addEventListener("click",function(ev){
   if(el.dataset.wrong){ openWrong(el.dataset.wrong, el.dataset.svc); return; }
   if(el.dataset.week){ openWeek(el.dataset.week); return; }
   if(el.dataset.weekDay){ openWeek(null, +el.dataset.weekDay); return; }
+  if(el.dataset.suggest){ put("suggest",el.dataset.suggest); toast(el.dataset.suggest==="off"?"Suggestions off.":el.dataset.suggest==="fewer"?"Fewer suggestions.":"Suggestions on."); pageMe(); return; }
+  if(el.hasAttribute("data-reset-suggest")){ put("visited",[]); toast("Started fresh."); pageMe(); return; }
   if(el.hasAttribute("data-clear-week")){ put("week",{}); toast("Back to our picks."); route(); return; }
   if(el.dataset.share){ shareTitle(title(el.dataset.share)); return; }
   if(el.hasAttribute("data-share-ten")){ shareTen(); return; }

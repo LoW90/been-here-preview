@@ -557,3 +557,10 @@ body{background:radial-gradient(120% 60% at 80% -10%,#3A1C3E 0%,transparent 60%)
 @media (max-width:420px){ .yt{width:16px} .you-strip{gap:12px} }
 .block .row-head{padding:0}
 #stageCopy .hero-acts .btn{white-space:normal;line-height:1.15;text-align:center}
+
+/* ---------- Suggestions: a say in what leans your way ---------- */
+.seg{display:inline-flex;gap:4px;padding:4px;border-radius:999px;border:1px solid var(--line);background:rgba(251,234,238,.04);margin:4px 0 10px}
+.seg-o{border:0;background:none;color:var(--text);font:inherit;padding:8px 18px;border-radius:999px;cursor:pointer;opacity:.7;transition:background .25s,opacity .25s}
+.seg-o.on{background:var(--text);color:var(--bg,#140B16);opacity:1}
+.seg-o:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#why{scroll-margin-top:80px}
