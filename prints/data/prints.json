@@ -97,6 +97,12 @@
    "slug": "hollis-grovner",
    "name": "Hollis Grovner",
    "city": "Savannah"
+  },
+  {
+   "slug": "p-carter",
+   "name": "P. Carter",
+   "city": "Brooklyn and Paris",
+   "imdb": "https://www.imdb.com/name/nm6293821/"
   }
  ],
  "prints": [
@@ -573,6 +579,101 @@
    "makerNote": "Nine summers. Some of the elders in the first reel are gone by the last.",
    "price": 4.99,
    "addedAt": "2026-09-01"
+  },
+  {
+   "slug": "the-paris-project",
+   "title": "The Paris Project",
+   "kind": "short",
+   "runtimeMinutes": 30,
+   "year": 2017,
+   "city": "Paris",
+   "country": "France",
+   "maker": "p-carter",
+   "colour": "#4A2440",
+   "threads": [
+    "homecoming"
+   ],
+   "categories": [
+    "drama",
+    "thriller"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "A Brooklyn artist starting over in Paris is pulled back into the city's underground art scene to settle an old debt.",
+   "makerNote": "P. Carter wanted the lead to be “as authentic and contradictory and human” as possible, and left the ending open (VICE, 2017).",
+   "credits": "Written and directed by P. Carter. With Terence Nance, Marie-France Alvarez and Nia Andrews.",
+   "price": 0,
+   "preview": true,
+   "previewNote": "Shown as a preview of how a real filmmaker's work would sit in Prints. Not on sale or playable here, and no agreement with the filmmaker is in place. Facts from IMDb and press; artwork is our own placeholder, not the film's.",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "slug": "saint-neon",
+   "title": "Saint Neon",
+   "kind": "short",
+   "runtimeMinutes": 24,
+   "year": 2023,
+   "city": "Brooklyn",
+   "country": "United States",
+   "maker": "p-carter",
+   "colour": "#24305A",
+   "threads": [
+    "returning-love",
+    "spirits"
+   ],
+   "categories": [
+    "sci-fi-fantasy"
+   ],
+   "qualifies": [
+    "creator"
+   ],
+   "hook": "A young time jumper in 2081 post-apocalyptic Brooklyn seeks to reunite with their lost loved ones on the astral plane.",
+   "makerNote": "Made with 160BPM, the film collective P. Carter founded, and Wombat Films in France. It premiered at the Bushwick Film Festival.",
+   "credits": "Written and directed by P. Carter. With Kamil Oshundara.",
+   "price": 0,
+   "preview": true,
+   "previewNote": "Shown as a preview of how a real filmmaker's work would sit in Prints. Not on sale or playable here, and no agreement with the filmmaker is in place. Facts from IMDb and press; artwork is our own placeholder, not the film's.",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "slug": "be-kind",
+   "title": "Be Kind",
+   "kind": "video",
+   "runtimeMinutes": 6,
+   "runtimeLabel": "5m 34s",
+   "year": 2025,
+   "city": "Paris",
+   "country": "France",
+   "maker": "p-carter",
+   "colour": "#5A3448",
+   "threads": [
+    "returning-love",
+    "memory"
+   ],
+   "categories": [
+    "music"
+   ],
+   "qualifies": [
+    "lead",
+    "creator",
+    "story"
+   ],
+   "hook": "Annahstasia's music video: a love that lasts across lifetimes, told in two storylines, past and present, on 16mm in Paris.",
+   "makerNote": "P. Carter calls it “a meditation on the soul's journey”, and says “memory was held in the grain of 16mm” (FEMMUSIC, 2025).",
+   "credits": "Written, directed and produced by P. Carter. With Annahstasia and Brighton Alfred. Shot by Victor Zynski.",
+   "watchUrl": "https://www.youtube.com/results?search_query=Annahstasia+Be+Kind+official+video",
+   "watchLabel": "Watch free on YouTube",
+   "price": 0,
+   "preview": true,
+   "previewNote": "Shown as a preview of how a real filmmaker's work would sit in Prints. Not on sale or playable here, and no agreement with the filmmaker is in place. Facts from IMDb and press; artwork is our own placeholder, not the film's.",
+   "addedAt": "2026-11-30"
   }
- ]
+ ],
+ "spotlight": {
+  "maker": "p-carter",
+  "note": "Shown as a preview. Not on sale."
+ }
 }

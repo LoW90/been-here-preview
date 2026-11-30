@@ -682,3 +682,27 @@ body{background:radial-gradient(120% 60% at 80% -10%,#3A1C3E 0%,transparent 60%)
 @media (max-width:760px){ .tabbar a{font-size:.66rem} .tabbar .ic{width:22px;height:22px} }
 @media (prefers-reduced-motion:reduce){ .split span,.bought-poster,.premiere-poster .art.drift,.screen.playing .screen-art{animation:none} }
 [hidden]{display:none !important}
+
+/* preview listings: a real filmmaker's work, shown with no agreement and not on sale */
+.spot-note{margin:-6px var(--gutter) 4px;font:italic 400 1rem/1.35 var(--display);color:var(--soft)}
+.block .spot-note{margin:6px 0 0}
+.preview-flag{margin:4px 0 10px;padding:10px 12px;border-radius:10px;font-size:.84rem;line-height:1.4;color:var(--soft);box-shadow:inset 0 0 0 1px var(--line);max-width:30rem}
+.price-0{color:var(--pink);font-weight:700}
+.btn.is-off{cursor:default;opacity:.75}
+
+/* back the artists: three stops, left to right on wide screens, top to bottom on phones */
+.flow{list-style:none;margin:0 var(--gutter);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,3vw,24px);max-width:900px}
+.flow li{position:relative;display:flex;flex-direction:column;gap:6px;padding:18px 16px;border-radius:16px;background:var(--card)}
+.flow b{font:400 clamp(1.8rem,6vw,2.4rem)/1 var(--display);font-variant-numeric:tabular-nums}
+.flow span{color:var(--soft);font-size:.9rem;line-height:1.3}
+.flow .to-maker{background:color-mix(in oklab,var(--pink) 22%,var(--card));box-shadow:inset 0 0 0 1px var(--pink)}
+.flow .to-maker b{color:var(--pink)}
+.flow li+li::before{content:"";position:absolute;left:calc(-1 * clamp(10px,3vw,24px));top:50%;width:clamp(10px,3vw,24px);height:1.5px;background:var(--pink);opacity:.6}
+@media (max-width:620px){
+  .flow{grid-template-columns:1fr;gap:12px}
+  .flow li{flex-direction:row;align-items:baseline;gap:14px}
+  .flow b{min-width:4.2ch}
+  .flow li+li::before{left:32px;top:-12px;width:1.5px;height:12px}
+}
+.back-acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px var(--gutter) 0}
+.block .flow,.block .back-acts{margin-left:0;margin-right:0}

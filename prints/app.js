@@ -110,7 +110,7 @@ function meta(t){
 }
 
 
-function rt(t){ if(t.runtimeMinutes){ var h=Math.floor(t.runtimeMinutes/60), m=t.runtimeMinutes%60; return (h?h+"h ":"")+(m?m+"m":""); } return t.length||""; }
+function rt(t){ if(t.runtimeLabel) return t.runtimeLabel; if(t.runtimeMinutes){ var h=Math.floor(t.runtimeMinutes/60), m=t.runtimeMinutes%60; return (h?h+"h ":"")+(m?m+"m":""); } return t.length||""; }
 function metaDots(t){ return [t.year, t.type==="series"?"Series":"Film", rt(t), t.countryName].filter(Boolean).join(" · "); }
 
 /* ---------- picking and ordering (the "algorithm", kept simple and explainable) ----------
@@ -485,7 +485,7 @@ function pageBrowse(params){
     if(ql) track("search",{query:q,result_count:res.length});
     if(list) track("list_view",{list_id:list.slug});
     var head = list ? esc(list.name) : thread ? esc(DATA.threads[thread].name) : genre ? esc(DATA.categories.filter(function(c){return c.id===genre;})[0].name) : ql ? "Results" : "On your services";
-    var pr = (ql && SHOP) ? SHOP.prints.filter(function(p){ return (p.title+" "+makerOf(p).name+" "+p.city+" "+p.year).toLowerCase().indexOf(ql)>-1; }) : [];
+    var pr = (ql && SHOP) ? SHOP.all.filter(function(p){ return (p.title+" "+makerOf(p).name+" "+p.city+" "+p.year).toLowerCase().indexOf(ql)>-1; }) : [];
     R.innerHTML=(pr.length?rail("Prints", pr.map(function(p){ return pcard(p); })):"")+'<section class="block"><h2 class="h-small">'+head+' <span class="soft">'+res.length+'</span></h2>'+(res.length ? '<div class="grid">'+res.map(function(t){ return card(t,{list:list&&list.slug}); }).join("")+'</div>'
       : '<p class="soft">Nothing matches. Try fewer filters.</p><a class="btn btn-ghost" href="#/browse">Clear</a>')+'</section>';
   }
@@ -618,19 +618,21 @@ function pageAbout(){
    A print follows the same bar as the rest of the site. Its money: the filmmaker gets 70% of the price,
    card fees come out of our share. All titles and filmmakers in data/prints.json are invented samples.
    ===================================================================================================== */
-var KINDS={feature:"Film",doc:"Documentary",short:"Short",series:"First episode"};
-var KIND_PL={feature:"Films",doc:"Documentaries",short:"Shorts",series:"Series"};
+var KINDS={feature:"Film",doc:"Documentary",short:"Short",series:"First episode",video:"Music video"};
+var KIND_PL={feature:"Films",doc:"Documentaries",short:"Shorts",series:"Series",video:"Music videos"};
 function adaptShop(s){
-  var S={ byId:{}, makers:{}, split:s.split, licence:s.licence, featured:s.featured, prices:s.prices };
+  var S={ byId:{}, makers:{}, split:s.split, licence:s.licence, featured:s.featured, prices:s.prices, spotlight:s.spotlight||null };
   (s.makers||[]).forEach(function(m){ S.makers[m.slug]=m; });
   S.prints=(s.prints||[]).map(function(p){
     var o=Object.assign({},p,{ id:p.slug, qualifies:(p.qualifies||[]).map(function(q){return QUAL[q]||q;}), threads:(p.threads||[]).filter(function(k){return THREADS[k];}) });
     S.byId[o.id]=o; return o; });
+  /* Preview listings (a real filmmaker's work shown with no agreement) never enter the shop's rows, checkout or You. */
+  S.all=S.prints; S.prints=S.all.filter(function(p){ return !p.preview; }); S.previews=S.all.filter(function(p){ return p.preview; });
   return S;
 }
 function print(id){ return SHOP && SHOP.byId[id]; }
-function usd(n){ return "$"+Number(n).toFixed(2); }
-function owns(id){ return MARKET.owns(id); }
+function usd(n){ return Number(n)===0 ? "$0" : "$"+Number(n).toFixed(2); }
+function owns(id){ var p=print(id); return !!p && !p.preview && MARKET.owns(id); }
 function makerOf(p){ return SHOP.makers[p.maker]||{name:p.maker,city:p.city}; }
 function pmeta(p){ return [p.year, KINDS[p.kind], rt(p), p.city].filter(Boolean).join(" · "); }
 function money(price){
@@ -650,10 +652,12 @@ function rankPrints(list){
 function edge(p){ return '<span class="edge" aria-hidden="true">'+esc(p.city)+'&nbsp;&nbsp;'+p.year+'</span>'; }
 function pcard(p){
   var own=owns(p.id), prog=own&&MARKET.progress(p.id);
-  return '<a class="card pcard" href="#/p/'+p.id+'" aria-label="'+esc(p.title)+', '+esc(KINDS[p.kind])+' by '+esc(makerOf(p).name)+', '+(own?"yours":usd(p.price))+'">'+
+  return '<a class="card pcard" href="#/p/'+p.id+'" aria-label="'+esc(p.title)+', '+esc(KINDS[p.kind])+' by '+esc(makerOf(p).name)+', '+(own?"yours":p.preview?"free, preview only":usd(p.price))+'">'+
     art(p)+edge(p)+'<span class="stub'+(own?" yours":"")+'">'+(own?(prog?"Resume":"Yours"):usd(p.price))+'</span></a>';
 }
 function buyBtn(p, big){
+  if(p.preview) return p.watchUrl ? '<a class="btn'+(big?" big":"")+'" href="'+esc(p.watchUrl)+'" target="_blank" rel="noopener">'+icon("play")+esc(p.watchLabel||"Watch")+'</a>'
+    : '<span class="btn'+(big?" big":"")+' btn-ghost is-off" aria-disabled="true">Preview only</span>';
   if(owns(p.id)) return '<a class="btn'+(big?" big":"")+'" href="#/play/'+p.id+'">'+icon("playfill")+(MARKET.progress(p.id)?"Resume":"Play")+'</a>';
   return '<button class="btn'+(big?" big":"")+'" type="button" data-buy="'+p.id+'">Own it, '+usd(p.price)+'</button>';
 }
@@ -667,16 +671,17 @@ function pRail(head, list, action){ return rail(head, list.map(function(p){ retu
 function pagePrints(params){
   if(!SHOP){ main.innerHTML='<section class="narrow"><h1>Prints didn’t load</h1><p class="soft">Check your connection.</p><button class="btn" type="button" onclick="location.reload()">Reload</button></section>'; return; }
   var kind=params.get("kind")||"", city=params.get("city")||"", mk=params.get("maker")||"";
-  var all=SHOP.prints, f=print(SHOP.featured)||all[0];
+  var all=SHOP.prints, f=print(SHOP.featured)||all[0], every=SHOP.all;
   var cities=[]; all.forEach(function(p){ if(cities.indexOf(p.city)<0) cities.push(p.city); });
   var chips=["","feature","doc","short","series"].map(function(k){
     return '<a class="chip" href="#/prints'+(k?'?kind='+k:'')+'" aria-pressed="'+(kind===k&&!city&&!mk)+'">'+(k?KIND_PL[k]:"All")+'</a>'; }).join("");
   var head='<section class="page-head prints-head"><div><h1>Prints</h1><p>Independent Black film to keep. Most of every sale goes to the person who made it.</p></div></section>'+
     '<nav class="chip-row" aria-label="Kinds of print">'+chips+'</nav>';
   if(kind||city||mk){
-    var res=rankPrints(all.filter(function(p){ return (!kind||p.kind===kind)&&(!city||p.city===city)&&(!mk||p.maker===mk); }));
+    var res=rankPrints(every.filter(function(p){ return (!kind||p.kind===kind)&&(!city||p.city===city)&&(!mk||p.maker===mk); }));
     var h = mk ? esc((SHOP.makers[mk]||{name:mk}).name) : city ? esc(city) : esc(KIND_PL[kind]);
-    main.innerHTML=head+'<section class="block"><h2 class="h-small">'+h+' <span class="soft">'+res.length+'</span></h2>'+
+    var sp=SHOP.spotlight, isSpot=sp && mk===sp.maker;
+    main.innerHTML=head+'<section class="block"><h2 class="h-small">'+h+' <span class="soft">'+res.length+'</span></h2>'+(isSpot?'<p class="spot-note">'+esc(sp.note)+'</p>':'')+
       (res.length?'<div class="grid">'+res.map(function(p){ return pcard(p); }).join("")+'</div>':'<p class="soft">Nothing here yet.</p><a class="btn btn-ghost" href="#/prints">All prints</a>')+'</section>'+sellStrip();
     return;
   }
@@ -688,21 +693,42 @@ function pagePrints(params){
         '<p class="hero-meta">'+esc(makerOf(f).name)+' · '+esc(pmeta(f))+'</p><p class="premiere-hook">'+esc(f.hook)+'</p>'+
         '<div class="hero-acts">'+buyBtn(f,true)+'<a class="btn btn-ghost big" href="#/p/'+f.id+'">More</a></div></div>'+
     '</section>'+
+    spotlightRow()+
     pRail("New prints", newest)+
     pRail("Shorts, for one sitting", rankPrints(all.filter(function(p){ return p.kind==="short"; })), '<a class="row-link" href="#/prints?kind=short">All '+icon("chev")+'</a>')+
     pRail("Documentaries", rankPrints(all.filter(function(p){ return p.kind==="doc"; })))+
     pRail("Films and first episodes", rankPrints(all.filter(function(p){ return p.kind==="feature"||p.kind==="series"; })))+
+    backArtists()+
     '<section class="row"><div class="row-head"><h2>By city</h2></div><nav class="chip-row" aria-label="Cities">'+cities.map(function(c){ return '<a class="chip" href="#/prints?city='+encodeURIComponent(c)+'">'+esc(c)+'</a>'; }).join("")+'</nav></section>'+
     sellStrip();
   track("list_view",{list_id:"prints"});
 }
-function sellStrip(){ return '<section class="row"><a class="join-strip sell-strip" href="#/sell"><span><b>Made something? Sell it here</b><small>You keep 70% of every sale, and your rights.</small></span><span class="btn small">Find out how</span></a></section>'; }
+function sellStrip(){ return '<section class="row"><a class="join-strip sell-strip" href="#/sell"><span><b>Made something? Sell it here</b><small>You keep 70% of every sale, and your rights.</small></span><span class="btn small">Show your work</span></a></section>'; }
+/* A real filmmaker's work, shown as a preview of how Prints would carry it. Clearly not on sale. */
+function spotlightRow(){
+  var sp=SHOP.spotlight; if(!sp || !SHOP.previews.length) return "";
+  var m=SHOP.makers[sp.maker]||{name:sp.maker}, list=SHOP.previews.filter(function(p){ return p.maker===sp.maker; });
+  return '<section class="row prints-row spot-row"><div class="row-head"><h2>'+esc(m.name)+'</h2><a class="row-link" href="#/prints?maker='+sp.maker+'">All '+icon("chev")+'</a></div>'+
+    '<p class="spot-note">'+esc(sp.note)+'</p>'+
+    '<div class="rail" role="list">'+list.map(function(p){ return '<div role="listitem">'+pcard(p)+'</div>'; }).join("")+'</div></section>';
+}
+/* Back the artists: where a sale goes, in three stops, and a way in. */
+function backArtists(){
+  var ex=SHOP.prices.feature, s=money(ex);
+  return '<section class="row back"><div class="row-head"><h2>Back the artists</h2></div>'+
+    '<ol class="flow" aria-label="Where a '+usd(ex)+' print goes">'+
+      '<li><b>'+usd(ex)+'</b><span>You buy a print</span></li>'+
+      '<li class="to-maker"><b>'+usd(s.maker)+'</b><span>Goes to the filmmaker</span></li>'+
+      '<li><b>'+usd(s.us+s.fee)+'</b><span>Card fees and running '+esc(NAME)+'</span></li>'+
+    '</ol>'+
+    '<div class="back-acts"><button class="btn" type="button" data-scroll=".prints-row:not(.spot-row)">Find a film to back</button><a class="btn btn-ghost" href="#/sell">Sell your film here</a></div></section>';
+}
 
 function pagePrint(id){
   var p=print(id);
   if(!p){ main.innerHTML='<section class="narrow"><h1>Not found</h1><p>This print may have been taken down by its filmmaker.</p><a class="btn" href="#/prints">All prints</a></section>'; return; }
-  var m=makerOf(p), own=owns(p.id), saved=MARKET.saved().indexOf(p.id)>-1, s=money(p.price);
-  var more=SHOP.prints.filter(function(o){ return o.maker===p.maker && o.id!==p.id; });
+  var m=makerOf(p), own=owns(p.id), saved=MARKET.saved().indexOf(p.id)>-1, s=money(p.price||SHOP.prices.feature);
+  var more=SHOP.all.filter(function(o){ return o.maker===p.maker && o.id!==p.id; });
   var like=rankPrints(SHOP.prints.filter(function(o){ return o.maker!==p.maker && (o.threads.some(function(k){return p.threads.indexOf(k)>-1;}) || o.categories.some(function(c){return p.categories.indexOf(c)>-1;})); })).slice(0,10);
   var kin=rank(DATA.titles.filter(function(t){ return t.threads.some(function(k){return p.threads.indexOf(k)>-1;}) || t.categories.some(function(c){return c!=="drama"&&p.categories.indexOf(c)>-1;}); })).slice(0,10);
   var pct=function(x){ return (x/p.price*100).toFixed(1)+"%"; };
@@ -712,27 +738,29 @@ function pagePrint(id){
     '<div class="t-body">'+
       '<h1>'+esc(p.title)+'</h1>'+
       '<p class="hero-meta">'+esc(pmeta(p))+'</p>'+
-      '<p class="by">By <a href="#/prints?maker='+p.maker+'">'+esc(m.name)+'</a></p>'+
+      '<p class="by">By <a href="#/prints?maker='+p.maker+'">'+esc(m.name)+'</a>'+(p.preview?' · <span class="price-0">$0</span>':'')+'</p>'+
+      (p.preview?'<p class="preview-flag">'+esc(p.previewNote)+'</p>':'')+
       '<ul class="chips" aria-label="Why it is here">'+p.qualifies.map(function(q){return '<li>'+esc(q)+'</li>';}).join("")+'</ul>'+
-      '<div class="t-watch">'+buyBtn(p,true)+'<p class="hero-cap">'+(own?"Yours. Stream it any time, or download it.":esc(SHOP.licence))+'</p></div>'+
-      '<div class="t-acts">'+
+      '<div class="t-watch">'+buyBtn(p,true)+'<p class="hero-cap">'+(p.preview?(p.watchUrl?"Free to watch where the artist put it.":"Not playable here."):own?"Yours. Stream it any time, or download it.":esc(SHOP.licence))+'</p></div>'+
+      (p.preview?'<div class="t-acts"><button class="icon-btn" type="button" data-share-print="'+p.id+'">'+icon("share")+'<span>Share</span></button></div>':'<div class="t-acts">'+
         '<button class="icon-btn" type="button" data-save="'+p.id+'" aria-pressed="'+saved+'">'+icon(saved?"saved":"save")+'<span>'+(saved?"Saved":"Save")+'</span></button>'+
         '<button class="icon-btn" type="button" data-gift="'+p.id+'">'+icon("gift")+'<span>Gift</span></button>'+
         '<button class="icon-btn" type="button" data-share-print="'+p.id+'">'+icon("share")+'<span>Share</span></button>'+
         (own?'<button class="icon-btn" type="button" data-download="'+p.id+'">'+icon("down")+'<span>Download</span></button>':'')+
-      '</div>'+
+      '</div>')+
       '<p class="t-hook">'+esc(p.hook)+'</p>'+
       '<details class="more"><summary>About</summary><blockquote class="maker-note"><p>'+esc(p.makerNote)+'</p><footer>'+esc(m.name)+', '+esc(m.city)+'</footer></blockquote>'+
-        '<p><b>Runs</b> '+esc(rt(p))+'</p><p><b>Made in</b> '+esc(p.city+", "+p.country)+'</p></details>'+
+        (p.credits?'<p>'+esc(p.credits)+'</p>':'')+'<p><b>Runs</b> '+esc(rt(p))+'</p><p><b>Made in</b> '+esc(p.city+", "+p.country)+'</p></details>'+
     '</div></div></article>'+
-  '<section class="block"><h2 class="h-small">Where your '+usd(p.price)+' goes</h2>'+
+  (p.preview ? backArtists() : '<section class="block"><h2 class="h-small">Where your '+usd(p.price)+' goes</h2>'+
     '<div class="split" role="img" aria-label="'+esc(m.name)+' gets '+usd(s.maker)+', card fees '+usd(s.fee)+', Been Here '+usd(s.us)+'">'+
       '<span class="sp-maker" style="width:'+pct(s.maker)+'"></span><span class="sp-fee" style="width:'+pct(s.fee)+'"></span><span class="sp-us" style="width:'+pct(s.us)+'"></span></div>'+
     '<ul class="split-key"><li><i class="k-maker"></i>'+esc(m.name)+'<b>'+usd(s.maker)+'</b></li><li><i class="k-fee"></i>Card fees<b>'+usd(s.fee)+'</b></li><li><i class="k-us"></i>'+esc(NAME)+'<b>'+usd(s.us)+'</b></li></ul>'+
-    '<p class="soft fine">Plus sales tax where it applies. A proposed split, for the preview.</p></section>'+
+    '<p class="soft fine">Plus sales tax where it applies. A proposed split, for the preview.</p></section>')+
   (more.length?pRail("More from "+esc(m.name), more, '<a class="row-link" href="#/prints?maker='+p.maker+'">All '+icon("chev")+'</a>'):"")+
   pRail("Prints like this", like)+
-  rail("On the streamers", kin.map(function(t){ return card(t); }));
+  rail("On the streamers", kin.map(function(t){ return card(t); }))+
+  (p.preview?'':backArtists())+sellStrip();
   track("print_view",{print_id:p.id});
 }
 function sharePrint(p){
@@ -743,6 +771,7 @@ function sharePrint(p){
 
 /* Checkout: one sheet. On the real site the Pay button opens Stripe's own card page; here nothing is charged. */
 function openBuy(id, gift){
+  if(print(id) && print(id).preview) return;
   var p=print(id), d=$("#buySheet"), s=money(p.price), m=makerOf(p), em=(ME&&ME.email)||get("email","")||"";
   d.innerHTML='<form class="sheet-in buy" id="buyForm" novalidate>'+
     '<div class="buy-head">'+art(p,"thumb")+'<div><h2 id="buyTitle">'+esc(p.title)+'</h2><p class="soft">'+esc(m.name)+' · '+esc(KINDS[p.kind])+', '+esc(rt(p))+'</p></div><b class="buy-price">'+usd(p.price)+'</b></div>'+
@@ -923,10 +952,11 @@ function go(){
 
 /* ---------- one delegated click handler ---------- */
 document.addEventListener("click",function(ev){
-  var el=ev.target.closest("[data-alert],[data-out],[data-list],[data-open-services],[data-wrong],[data-share],[data-share-ten],[data-week],[data-week-day],[data-clear-week],[data-buy],[data-gift],[data-save],[data-share-print],[data-download]");
+  var el=ev.target.closest("[data-alert],[data-out],[data-list],[data-open-services],[data-wrong],[data-share],[data-share-ten],[data-week],[data-week-day],[data-clear-week],[data-buy],[data-gift],[data-save],[data-share-print],[data-download],[data-scroll]");
   var tapped=ev.target.closest&&ev.target.closest("a.card,a.slide");
   if(tapped){ document.querySelectorAll("[style*='view-transition-name']").forEach(function(x){ x.style.viewTransitionName=""; }); document.querySelectorAll(".vt").forEach(function(x){ x.style.viewTransitionName="none"; }); var ta=tapped.querySelector(".art"); if(ta) ta.style.viewTransitionName="poster"; }
   if(!el) return;
+  if(el.dataset.scroll){ var tg=document.querySelector(el.dataset.scroll); if(tg) tg.scrollIntoView({behavior:REDUCED?"auto":"smooth",block:"start"}); return; }
   if(el.dataset.buy){ openBuy(el.dataset.buy,false); return; }
   if(el.dataset.gift){ openBuy(el.dataset.gift,true); return; }
   if(el.dataset.save){ var on=MARKET.toggleSave(el.dataset.save); el.setAttribute("aria-pressed",String(on)); el.innerHTML=icon(on?"saved":"save")+'<span>'+(on?"Saved":"Save")+'</span>'; toast(on?"Saved. Find it under You.":"Taken out of saved."); return; }
